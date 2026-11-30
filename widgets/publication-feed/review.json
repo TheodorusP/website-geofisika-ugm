@@ -219,7 +219,7 @@
       "Budi Eka Nurcahya",
       "Sismanto"
     ],
-    "journal": null,
+    "journal": "ESS Open Archive",
     "issns": []
   },
   {
@@ -1073,6 +1073,19 @@
     ]
   },
   {
+    "id": "https://openalex.org/W4411974828",
+    "title": "Integrating seismicity parameter analysis and gravity anomaly characterization to enhance the accuracy of earthquake hazard assessment: a case study in Cenderawasih Bay, Indonesia",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Sismanto"
+    ],
+    "journal": "Journal of Seismology",
+    "issns": [
+      "1383-4649",
+      "1573-157X"
+    ]
+  },
+  {
     "id": "https://openalex.org/W4200091360",
     "title": "Mapping the Potential Liquefaction Area in Yogyakarta City Based on Ground Shear Strain Data: Ilham Ilham, Urip Nurwijayanto Prabowo, Sismanto Sismanto",
     "reason": "unverified_or_ineligible_ranking",
@@ -1203,6 +1216,29 @@
     ]
   },
   {
+    "id": "https://openalex.org/W4402152415",
+    "title": "Identification of Underground River Flow Using VLF (Very Low Frequency) and Geoelectricity at Karstic Area",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Sismanto"
+    ],
+    "journal": "International Journal of Hydrological and Environmental for Sustainability",
+    "issns": [
+      "2828-5050",
+      "2828-6405"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4391308910",
+    "title": "Mapping potential surface runoff areas in Batam with geographic Information system for flood mitigation",
+    "reason": "not_journal_article_or_review",
+    "staff": [
+      "Sismanto"
+    ],
+    "journal": "Geoinformation Science Symposium (GSS)",
+    "issns": []
+  },
+  {
     "id": "https://openalex.org/W4396929770",
     "title": "Quaternary Deposit Response to Earthquakes in Pemalang City Based on Peak Ground Acceleration, Earthquake Intensity, and Microtremor Method",
     "reason": "unverified_or_ineligible_ranking",
@@ -1213,6 +1249,19 @@
     "issns": [
       "2355-9306",
       "2355-9314"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4402152241",
+    "title": "Identification of Subsurface Structures Using Topex Altimetry Satellite Gravity Data: Implications for Preliminary Surveys of Geothermal Existence",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Sismanto"
+    ],
+    "journal": "International Journal of Hydrological and Environmental for Sustainability",
+    "issns": [
+      "2828-5050",
+      "2828-6405"
     ]
   },
   {
@@ -1256,66 +1305,6 @@
     ]
   },
   {
-    "id": "https://openalex.org/W4285172665",
-    "title": "A Study Experimental of Design Considerations of Constant Input Current Source",
-    "reason": "unverified_author",
-    "staff": [],
-    "journal": "Journal of Engineering Science and Technology Review",
-    "issns": [
-      "1791-2377",
-      "1791-9320"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W4411974828",
-    "title": "Integrating seismicity parameter analysis and gravity anomaly characterization to enhance the accuracy of earthquake hazard assessment: a case study in Cenderawasih Bay, Indonesia",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Sismanto"
-    ],
-    "journal": "Journal of Seismology",
-    "issns": [
-      "1383-4649",
-      "1573-157X"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W4402152415",
-    "title": "Identification of Underground River Flow Using VLF (Very Low Frequency) and Geoelectricity at Karstic Area",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Sismanto"
-    ],
-    "journal": "International Journal of Hydrological and Environmental for Sustainability",
-    "issns": [
-      "2828-5050",
-      "2828-6405"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W4391308910",
-    "title": "Mapping potential surface runoff areas in Batam with geographic Information system for flood mitigation",
-    "reason": "not_journal_article_or_review",
-    "staff": [
-      "Sismanto"
-    ],
-    "journal": "Geoinformation Science Symposium (GSS)",
-    "issns": []
-  },
-  {
-    "id": "https://openalex.org/W4402152241",
-    "title": "Identification of Subsurface Structures Using Topex Altimetry Satellite Gravity Data: Implications for Preliminary Surveys of Geothermal Existence",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Sismanto"
-    ],
-    "journal": "International Journal of Hydrological and Environmental for Sustainability",
-    "issns": [
-      "2828-5050",
-      "2828-6405"
-    ]
-  },
-  {
     "id": "https://openalex.org/W4294884485",
     "title": "Identification of sediment–basement structure in West Papua province, Indonesia, using gravity and magnetic data inversion as an Earth’s crust stress indicator",
     "reason": "unverified_or_ineligible_ranking",
@@ -1327,6 +1316,17 @@
       "0001-5725",
       "1895-6572",
       "1895-7455"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4285172665",
+    "title": "A Study Experimental of Design Considerations of Constant Input Current Source",
+    "reason": "unverified_author",
+    "staff": [],
+    "journal": "Journal of Engineering Science and Technology Review",
+    "issns": [
+      "1791-2377",
+      "1791-9320"
     ]
   },
   {
@@ -1459,6 +1459,32 @@
     ]
   },
   {
+    "id": "https://openalex.org/W4410127494",
+    "title": "Implementation of Deterministic and Multimineral Method in Petrophysical Analysis for Identifying Low Resistivity Reservoir in Tesla Field, Air Benakat Formation, South Sumatera Basin",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Sudarmaji"
+    ],
+    "journal": "Aceh International Journal of Science and Technology",
+    "issns": [
+      "2088-9860",
+      "2503-2348"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4404334547",
+    "title": "An Implementation of XGBoost and Random Forest Algorithm to Estimate Effective Porosity and Permeability on Well log data at Fajar Field, South Sumatera Basin, Indonesia",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Sudarmaji"
+    ],
+    "journal": "INDONESIAN JOURNAL OF APPLIED PHYSICS",
+    "issns": [
+      "2089-0133",
+      "2477-6416"
+    ]
+  },
+  {
     "id": "https://openalex.org/W4411410497",
     "title": "Petrophysical Analysis and Seismic Attribute for Reservoir Characterization in “AMN” Field, Talang Akar Formation, South Sumatra Basin",
     "reason": "unverified_or_ineligible_ranking",
@@ -1496,32 +1522,6 @@
     "issns": [
       "1742-6588",
       "1742-6596"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W4410127494",
-    "title": "Implementation of Deterministic and Multimineral Method in Petrophysical Analysis for Identifying Low Resistivity Reservoir in Tesla Field, Air Benakat Formation, South Sumatera Basin",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Sudarmaji"
-    ],
-    "journal": "Aceh International Journal of Science and Technology",
-    "issns": [
-      "2088-9860",
-      "2503-2348"
-    ]
-  },
-  {
-    "id": "https://openalex.org/W4404334547",
-    "title": "An Implementation of XGBoost and Random Forest Algorithm to Estimate Effective Porosity and Permeability on Well log data at Fajar Field, South Sumatera Basin, Indonesia",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Sudarmaji"
-    ],
-    "journal": "INDONESIAN JOURNAL OF APPLIED PHYSICS",
-    "issns": [
-      "2089-0133",
-      "2477-6416"
     ]
   },
   {
@@ -1598,6 +1598,16 @@
     "issns": [
       "2296-6463"
     ]
+  },
+  {
+    "id": "https://openalex.org/W7204863150",
+    "title": "Integrating Time-Reverse Modeling with Low-Frequency Passive Seismic for Enhanced Hydrocarbon Depth Estimation",
+    "reason": "not_journal_article_or_review",
+    "staff": [
+      "Theodosius Marwan Irnaka"
+    ],
+    "journal": "EAGE Asia Pacific Meeting on Near Surface Geoscience & Engineering",
+    "issns": []
   },
   {
     "id": "https://openalex.org/W7117538810",
@@ -1794,6 +1804,19 @@
     "issns": [
       "1511-788X",
       "2289-7860"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4412949351",
+    "title": "Seismic Risk Analysis of the Serpong Nuclear Complex and the RSG-GAS Reactor Using Microseismic Methods",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Wiwit Suryanto"
+    ],
+    "journal": "Atom Indonesia",
+    "issns": [
+      "0126-1568",
+      "2356-5322"
     ]
   },
   {
