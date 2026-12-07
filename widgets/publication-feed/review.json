@@ -78,6 +78,20 @@
     ]
   },
   {
+    "id": "https://openalex.org/W4408535024",
+    "title": "Occurrence of ionospheric scintillation during geomagnetic storms in Indonesia (2003–2024) using superposed epoch analysis",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Afif Rakhman",
+      "Theodosius Marwan Irnaka"
+    ],
+    "journal": "Earth and Planetary Physics",
+    "issns": [
+      "2096-3955",
+      "2097-6860"
+    ]
+  },
+  {
     "id": "https://openalex.org/W4399343601",
     "title": "Investigation of Geomagnetic Storm Effects to Ionosphere over Pontianak: A Study Case",
     "reason": "not_journal_article_or_review",
@@ -1033,6 +1047,19 @@
     ]
   },
   {
+    "id": "https://openalex.org/W7150755246",
+    "title": "Seismic Characteristics of Mount Agung during the October–November 2017 Period",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Sismanto"
+    ],
+    "journal": "Jurnal Penelitian Pendidikan IPA",
+    "issns": [
+      "2407-795X",
+      "2460-2582"
+    ]
+  },
+  {
     "id": "https://openalex.org/W7140224027",
     "title": "GEOMECHANICAL ANALYSIS TO DETERMINE THE MAXIMUM LIMIT OF WATER INJECTION IN THE KEUTAPANGAN FORMATION, “ZA” FIELD, NORTH SUMATRA BASIN",
     "reason": "unverified_or_ineligible_ranking",
@@ -1356,19 +1383,6 @@
     ]
   },
   {
-    "id": "https://openalex.org/W7150755246",
-    "title": "Seismic Characteristics of Mount Agung during the October–November 2017 Period",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Sismanto"
-    ],
-    "journal": "Jurnal Penelitian Pendidikan IPA",
-    "issns": [
-      "2407-795X",
-      "2460-2582"
-    ]
-  },
-  {
     "id": "https://openalex.org/W4412009104",
     "title": "Metode Double-Difference Untuk Merelokasi Hiposenter Gempabumi Susulan Seririt Singaraja",
     "reason": "unverified_or_ineligible_ranking",
@@ -1621,16 +1635,15 @@
     "issns": []
   },
   {
-    "id": "https://openalex.org/W4408535024",
-    "title": "Occurrence of ionospheric scintillation during geomagnetic storms in Indonesia (2003–2024) using superposed epoch analysis",
+    "id": "https://openalex.org/W7241969207",
+    "title": "SEISMIC EVENTS DETECTION AND CLASSIFICATION USING STA-LTA WITH LONG SHORT-TERM MEMORY (LSTM) ALGORITHM",
     "reason": "unverified_or_ineligible_ranking",
     "staff": [
-      "Theodosius Marwan Irnaka"
+      "Wiwit Suryanto"
     ],
-    "journal": "Earth and Planetary Physics",
+    "journal": "ASEAN Engineering Journal",
     "issns": [
-      "2096-3955",
-      "2097-6860"
+      "2586-9159"
     ]
   },
   {
@@ -1716,6 +1729,19 @@
     "issns": []
   },
   {
+    "id": "https://openalex.org/W7136671650",
+    "title": "Analysis of Stress Ratio and Stress Regime in West Java",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Wiwit Suryanto"
+    ],
+    "journal": "Indonesian Journal on Geoscience",
+    "issns": [
+      "2355-9306",
+      "2355-9314"
+    ]
+  },
+  {
     "id": "https://openalex.org/W7122547177",
     "title": "ORCA: AI-powered Autonomous Underwater Vehicle for Subaquatic Exploration",
     "reason": "unverified_or_ineligible_ranking",
@@ -1753,6 +1779,16 @@
       "2252-9039",
       "2655-3198"
     ]
+  },
+  {
+    "id": "https://openalex.org/W7104558019",
+    "title": "Homogeneous Earthquake Catalog of Indonesia v1 (88 AD–2024)",
+    "reason": "not_journal_article_or_review",
+    "staff": [
+      "Wiwit Suryanto"
+    ],
+    "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+    "issns": []
   },
   {
     "id": "https://openalex.org/W4415487742",
@@ -1969,19 +2005,6 @@
     ]
   },
   {
-    "id": "https://openalex.org/W4403055896",
-    "title": "Profil Perubahan Nilai Resistivitas Reservoar Pada Batu Pasir Karena Pengaruh Mineral Glaukonit",
-    "reason": "unverified_or_ineligible_ranking",
-    "staff": [
-      "Wiwit Suryanto"
-    ],
-    "journal": "Lembaran Publikasi Minyak dan Gas Bumi",
-    "issns": [
-      "2089-3396",
-      "2598-0300"
-    ]
-  },
-  {
     "id": "https://openalex.org/W4402058752",
     "title": "Quantifying the Impact of Siderite Composition and Reservoir Resistivity (Rt) on Water Saturation Estimation in Low-Resistivity Sideritic Sandstone Reservoirs Using the Graphic Plot Method",
     "reason": "unverified_or_ineligible_ranking",
@@ -1992,6 +2015,19 @@
     "issns": [
       "2089-3361",
       "2541-0520"
+    ]
+  },
+  {
+    "id": "https://openalex.org/W4403055896",
+    "title": "Profil Perubahan Nilai Resistivitas Reservoar Pada Batu Pasir Karena Pengaruh Mineral Glaukonit",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Wiwit Suryanto"
+    ],
+    "journal": "Lembaran Publikasi Minyak dan Gas Bumi",
+    "issns": [
+      "2089-3396",
+      "2598-0300"
     ]
   },
   {
@@ -2125,8 +2161,8 @@
     ]
   },
   {
-    "id": "https://openalex.org/W4390090434",
-    "title": "Low sulfidation epithermal gold mineralization at Tambang Sawah, Lebong, Bengkulu Province, Indonesia",
+    "id": "https://openalex.org/W4390072972",
+    "title": "Study Characteristics of a Multipurpose Reactor Building G.A. Siwabessy using Floor Spectral Ratio",
     "reason": "not_journal_article_or_review",
     "staff": [
       "Wiwit Suryanto"
@@ -2138,8 +2174,8 @@
     ]
   },
   {
-    "id": "https://openalex.org/W4390072972",
-    "title": "Study Characteristics of a Multipurpose Reactor Building G.A. Siwabessy using Floor Spectral Ratio",
+    "id": "https://openalex.org/W4390090434",
+    "title": "Low sulfidation epithermal gold mineralization at Tambang Sawah, Lebong, Bengkulu Province, Indonesia",
     "reason": "not_journal_article_or_review",
     "staff": [
       "Wiwit Suryanto"
