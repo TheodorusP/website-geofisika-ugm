@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "works": [
     {
       "id": "https://openalex.org/W4390072844",
@@ -9,6 +9,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4390072844",
         "doi": "https://doi.org/10.1051/e3sconf/202346801001"
@@ -31,6 +32,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -478,19 +480,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1408,
+      "fwci": 3.1798,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88133358,
+        "value": 0.88301608,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 95
+        "min": 68,
+        "max": 72
       },
       "biblio": {
         "volume": "468",
@@ -741,6 +743,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -784,6 +787,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -824,6 +828,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -857,6 +862,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -1420,6 +1426,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-10-13",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4415117326",
         "doi": "https://doi.org/10.4028/p-0wuc6z"
@@ -1441,6 +1448,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310317839",
           "host_organization_name": "Trans Tech Publications",
@@ -2104,6 +2112,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310317839",
             "host_organization_name": "Trans Tech Publications",
@@ -2646,6 +2655,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-07-23",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4413978936",
         "doi": "https://doi.org/10.1109/isitia66279.2025.11137529"
@@ -2665,6 +2675,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319808",
           "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -3142,6 +3153,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319808",
             "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -3756,6 +3768,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-06-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4399343601",
         "doi": "https://doi.org/10.1007/978-981-97-0740-9_51"
@@ -3778,6 +3791,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "norway-1"
@@ -4285,19 +4299,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.8377,
+      "fwci": 3.7515,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89423585,
+        "value": 0.89110994,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 95
+        "min": 65,
+        "max": 71
       },
       "biblio": {
         "volume": null,
@@ -4535,6 +4549,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "norway-1"
@@ -4564,8 +4579,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 14,
@@ -4616,6 +4631,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4390073150",
         "doi": "https://doi.org/10.1051/e3sconf/202346801006"
@@ -4638,6 +4654,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -5298,6 +5315,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -5341,6 +5359,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -5381,6 +5400,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -5414,6 +5434,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -5968,6 +5989,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4296473308",
         "doi": "https://doi.org/10.1063/5.0108047"
@@ -5991,6 +6013,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -6409,6 +6432,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -6439,8 +6463,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -6732,6 +6756,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-08-02",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7236709628",
         "doi": "https://doi.org/10.1007/978-981-95-7864-1_42"
@@ -6754,6 +6779,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -7263,6 +7289,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -7349,6 +7376,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-06-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4415003539",
         "doi": "https://doi.org/10.1109/caibda65784.2025.11183569"
@@ -7368,6 +7396,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -7387,8 +7416,8 @@
         {
           "id": "https://openalex.org/W4415003270",
           "display_name": "2025 5th International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "relationship": "subwork",
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -7756,19 +7785,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5751,
+      "fwci": 2.5684,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83697105,
+        "value": 0.83787814,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 93
+        "min": 69,
+        "max": 78
       },
       "biblio": {
         "volume": null,
@@ -8142,6 +8171,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -8161,8 +8191,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4390000104904175,
           "display_name": "Life on land",
+          "score": 0.4390000104904175,
           "id": "https://metadata.un.org/sdg/15"
         }
       ],
@@ -8846,7 +8876,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -8857,6 +8887,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-02-15",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4407567189",
         "doi": "https://doi.org/10.1007/978-981-96-1344-1_32"
@@ -8879,6 +8910,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "norway-1"
@@ -9201,11 +9233,13 @@
         {
           "author_position": "middle",
           "author": {
-            "id": null,
+            "id": "https://openalex.org/A5020593341",
             "display_name": "Fitri Nuraeni",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-8886-9186",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8886-9186"
+            ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
@@ -9767,6 +9801,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "norway-1"
@@ -9851,7 +9886,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4407567189",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2025-02-14T00:00:00"
     },
     {
@@ -9862,6 +9897,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4401037374",
         "doi": "https://doi.org/10.3997/2214-4609.202471067"
@@ -9881,6 +9917,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -10461,19 +10498,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1783,
+      "fwci": 1.1928,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63139219,
+        "value": 0.63727291,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 93
+        "min": 54,
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -10671,6 +10708,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -11145,6 +11183,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4402462933",
         "doi": "https://doi.org/10.3997/2214-4609.202420139"
@@ -11164,6 +11203,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -11670,19 +11710,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1783,
+      "fwci": 1.1928,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63139219,
+        "value": 0.63727291,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 92
+        "min": 54,
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -11911,6 +11951,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -12269,6 +12310,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4402462761",
         "doi": "https://doi.org/10.3997/2214-4609.202420123"
@@ -12288,6 +12330,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -12953,6 +12996,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -13463,6 +13507,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4406188963",
         "doi": "https://doi.org/10.3997/2214-4609.202472067"
@@ -13482,6 +13527,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -14290,6 +14336,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -14759,6 +14806,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4392582714",
         "doi": "https://doi.org/10.5194/egusphere-egu24-7943"
@@ -14778,6 +14826,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -15587,6 +15636,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -15620,6 +15670,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I161046081",
             "host_organization_name": "University of Freiburg",
@@ -15652,6 +15703,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -15673,9 +15725,9 @@
       },
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/13",
+          "display_name": "Climate action",
           "score": 0.685699999332428,
-          "display_name": "Climate action"
+          "id": "https://metadata.un.org/sdg/13"
         }
       ],
       "study_designs": [],
@@ -16535,6 +16587,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-01-20",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4392584968",
         "doi": "https://doi.org/10.5194/egusphere-egu24-5415"
@@ -16554,6 +16607,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -17255,6 +17309,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -17288,6 +17343,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/I161046081",
             "host_organization_name": "University of Freiburg",
@@ -17320,6 +17376,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -17885,6 +17942,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4387956961",
         "doi": "https://doi.org/10.1088/1755-1315/1233/1/012030"
@@ -17907,6 +17965,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -18458,6 +18517,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -18500,6 +18560,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -19134,6 +19195,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4293577051",
         "doi": "https://doi.org/10.1088/1755-1315/1071/1/012017"
@@ -19156,6 +19218,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -19515,19 +19578,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.3176,
+      "fwci": 10.8385,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97432972,
+        "value": 0.97575431,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 96
+        "min": 68,
+        "max": 71
       },
       "biblio": {
         "volume": "1071",
@@ -19798,6 +19861,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -19840,6 +19904,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -19869,8 +19934,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4293577051.pdf",
@@ -20272,6 +20337,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-03-27",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4220942171",
         "doi": "https://doi.org/10.5194/egusphere-egu22-2087"
@@ -20291,6 +20357,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -21288,6 +21355,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310313756",
             "host_organization_name": "Copernicus Publications",
@@ -21322,6 +21390,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310313756",
           "host_organization_name": "Copernicus Publications",
@@ -22095,6 +22164,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4390073212",
         "doi": "https://doi.org/10.1051/e3sconf/202346809002"
@@ -22117,6 +22187,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -22325,19 +22396,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5868,
+      "fwci": 3.6063,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91976226,
+        "value": 0.91901796,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 97
+        "min": 75,
+        "max": 78
       },
       "biblio": {
         "volume": "468",
@@ -22597,6 +22668,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -22640,6 +22712,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -22680,6 +22753,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -22713,6 +22787,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -23234,6 +23309,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-09-14",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4404103495",
         "doi": "https://doi.org/10.1183/13993003.congress-2024.pa631"
@@ -23256,6 +23332,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -23831,6 +23908,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -23867,17 +23945,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/3",
           "score": 1.0,
-          "display_name": "Good health and well-being"
+          "display_name": "Good health and well-being",
+          "id": "https://metadata.un.org/sdg/3"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -24505,6 +24583,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4385884921",
         "doi": "https://doi.org/10.1063/5.0164858"
@@ -24528,6 +24607,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -24712,19 +24792,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0502,
+      "fwci": 1.0599,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65323036,
+        "value": 0.65847348,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 92
+        "min": 53,
+        "max": 63
       },
       "biblio": {
         "volume": "2858",
@@ -24933,6 +25013,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -25394,6 +25475,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4293577095",
         "doi": "https://doi.org/10.1088/1755-1315/1071/1/012025"
@@ -25416,6 +25498,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -25505,10 +25588,8 @@
             "id": "https://openalex.org/A5033664469",
             "display_name": "P Utami",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-1325-9877",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-1325-9877"
-            ]
+            "orcid": null,
+            "observed_orcids": []
           },
           "acted_on_behalf_of": [],
           "institutions": [
@@ -25609,19 +25690,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8542,
+      "fwci": 0.8793,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.62710202,
+        "value": 0.63959459,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 95
+        "min": 68,
+        "max": 71
       },
       "biblio": {
         "volume": "1071",
@@ -25897,6 +25978,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -25939,6 +26021,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -26485,7 +26568,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-01T09:48:08.866793",
       "created_date": "2022-08-30T00:00:00"
     },
     {
@@ -26496,6 +26579,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4409737054",
         "doi": "https://doi.org/10.1088/1755-1315/1486/1/012021"
@@ -26518,6 +26602,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -26848,19 +26933,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 14.3166,
+      "fwci": 14.0883,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9881312,
+        "value": 0.98768054,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
         "min": 87,
-        "max": 97
+        "max": 89
       },
       "biblio": {
         "volume": "1486",
@@ -27078,6 +27163,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -27120,6 +27206,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -27616,6 +27703,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-29",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4391308910",
         "doi": "https://doi.org/10.1117/12.3009757"
@@ -27635,6 +27723,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310315543",
           "host_organization_name": "SPIE",
@@ -27767,11 +27856,13 @@
         {
           "author_position": "middle",
           "author": {
-            "id": null,
-            "display_name": "Satriya B. Aji",
+            "id": "https://openalex.org/A5039811760",
+            "display_name": "Satriya Bayu Aji",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-4963-2709",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4963-2709"
+            ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
@@ -27897,19 +27988,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.9354,
+      "fwci": 0.941,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65996986,
+        "value": 0.66437177,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 92
+        "min": 54,
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -28197,6 +28288,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310315543",
             "host_organization_name": "SPIE",
@@ -28221,13 +28313,13 @@
       "sustainable_development_goals": [
         {
           "score": 0.7646999955177307,
-          "id": "https://metadata.un.org/sdg/11",
-          "display_name": "Sustainable cities and communities"
+          "display_name": "Sustainable cities and communities",
+          "id": "https://metadata.un.org/sdg/11"
         },
         {
           "score": 0.6618000268936157,
-          "id": "https://metadata.un.org/sdg/6",
-          "display_name": "Clean water and sanitation"
+          "display_name": "Clean water and sanitation",
+          "id": "https://metadata.un.org/sdg/6"
         }
       ],
       "study_designs": [],
@@ -28720,7 +28812,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-11-30T10:53:49.223530",
       "created_date": "2024-01-30T00:00:00"
     },
     {
@@ -28731,6 +28823,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7171654705",
         "doi": "https://doi.org/10.1088/1755-1315/1651/1/012010"
@@ -28753,6 +28846,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -29226,6 +29320,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -29268,6 +29363,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -29696,6 +29792,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7171704961",
         "doi": "https://doi.org/10.1088/1755-1315/1651/1/012008"
@@ -29718,6 +29815,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -30262,6 +30360,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -30304,6 +30403,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -30726,6 +30826,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-05-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4379383991",
         "doi": "https://doi.org/10.1088/1742-6596/2498/1/012011"
@@ -30748,6 +30849,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -30934,19 +31036,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.7381,
+      "fwci": 11.5092,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 15,
+      "cited_by_count": 16,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99,
+        "value": 0.99157818,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 99
+        "min": 90,
+        "max": 91
       },
       "biblio": {
         "volume": "2498",
@@ -31201,6 +31303,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -31248,6 +31351,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -31295,7 +31399,7 @@
         "pdf": "https://content.openalex.org/works/W4379383991.pdf",
         "grobid_xml": "https://content.openalex.org/works/W4379383991.grobid-xml"
       },
-      "referenced_works_count": 10,
+      "referenced_works_count": 9,
       "referenced_works": [
         "https://openalex.org/W44043868",
         "https://openalex.org/W1678356000",
@@ -31305,7 +31409,6 @@
         "https://openalex.org/W2529108047",
         "https://openalex.org/W3164710688",
         "https://openalex.org/W3167680523",
-        "https://openalex.org/W6672678346",
         "https://openalex.org/W6910681941"
       ],
       "related_works": [
@@ -31689,10 +31792,10 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 4
+          "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2023-06-06T00:00:00"
     },
     {
@@ -31703,6 +31806,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W7204863150",
         "doi": "https://doi.org/10.3997/2214-4609.202671065"
@@ -31722,6 +31826,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -32322,6 +32427,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -32843,6 +32949,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-11-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7225772517",
         "doi": "https://doi.org/10.1088/1742-6596/3348/1/012013"
@@ -32865,6 +32972,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -33567,6 +33675,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -33614,6 +33723,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -34247,6 +34357,7 @@
       "alternate_titles": [],
       "publication_year": 2026,
       "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W7162662787",
         "doi": "https://doi.org/10.1088/1755-1315/1620/1/012019"
@@ -34269,6 +34380,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -34764,6 +34876,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -34806,6 +34919,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -35189,6 +35303,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-10-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4414803014",
         "doi": "https://doi.org/10.1007/978-3-031-92119-3_13"
@@ -35211,6 +35326,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -35241,8 +35357,8 @@
         {
           "id": "https://openalex.org/W4414802689",
           "display_name": "Geographic Approaches to Climate Change and Mitigation: Urban and Rural Perspectives (Volume 1)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "relationship": "subwork",
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -35760,6 +35876,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -35874,7 +35991,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414803014",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -35885,6 +36002,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4415793909",
         "doi": "https://doi.org/10.1088/1755-1315/1547/1/012008"
@@ -35907,6 +36025,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -36254,19 +36373,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5792,
+      "fwci": 3.5221,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82887354,
+        "value": 0.82774002,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 93
+        "min": 69,
+        "max": 79
       },
       "biblio": {
         "volume": "1547",
@@ -36539,6 +36658,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -36581,6 +36701,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -37186,6 +37307,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-06-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4412157948",
         "doi": "https://doi.org/10.1088/1755-1315/1517/1/012052"
@@ -37208,6 +37330,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -37632,6 +37755,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -37674,6 +37798,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -38158,6 +38283,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-04-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4409737537",
         "doi": "https://doi.org/10.1088/1755-1315/1486/1/012018"
@@ -38180,6 +38306,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -38721,6 +38848,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -38763,6 +38891,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -39272,6 +39401,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-02-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4407876597",
         "doi": "https://doi.org/10.1088/1755-1315/1458/1/012006"
@@ -39294,6 +39424,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -39795,6 +39926,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -39837,6 +39969,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -40264,6 +40397,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-11-08",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4404954325",
         "doi": "https://doi.org/10.1109/icares64249.2024.10767975"
@@ -40283,6 +40417,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319808",
           "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -40683,19 +40818,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6362,
+      "fwci": 2.5904,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89465503,
+        "value": 0.89190507,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 97
+        "min": 78,
+        "max": 81
       },
       "biblio": {
         "volume": null,
@@ -40927,6 +41062,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319808",
             "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -41528,6 +41664,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-10-24",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4409474735",
         "doi": "https://doi.org/10.1109/icic64337.2024.10957023"
@@ -41547,6 +41684,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319808",
           "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -41570,8 +41708,8 @@
         {
           "id": "https://openalex.org/W4409474942",
           "display_name": "2024 Ninth International Conference on Informatics and Computing (ICIC)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "relationship": "subwork",
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -41971,6 +42109,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319808",
             "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -42390,7 +42529,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409474735",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-04-16T00:00:00"
     },
     {
@@ -42401,6 +42540,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-06-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4399342490",
         "doi": "https://doi.org/10.1007/978-981-97-0740-9_41"
@@ -42423,6 +42563,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "norway-1"
@@ -42713,19 +42854,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5571,
+      "fwci": 2.5642,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91706775,
+        "value": 0.91663606,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 89,
-        "max": 95
+        "min": 71,
+        "max": 75
       },
       "biblio": {
         "volume": null,
@@ -42958,6 +43099,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "norway-1"
@@ -43080,6 +43222,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-06-05",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4399345264",
         "doi": "https://doi.org/10.1007/978-981-97-0740-9_49"
@@ -43102,6 +43245,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "norway-1"
@@ -43499,19 +43643,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8524,
+      "fwci": 0.8547,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.712699,
+        "value": 0.71391847,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 92
+        "min": 54,
+        "max": 65
       },
       "biblio": {
         "volume": null,
@@ -43766,6 +43910,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "norway-1"
@@ -43873,6 +44018,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4399078980",
         "doi": "https://doi.org/10.1063/5.0201190"
@@ -43896,6 +44042,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -44232,19 +44379,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.8708,
+      "fwci": 1.882,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.7938222,
+        "value": 0.79665601,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 93
+        "min": 65,
+        "max": 71
       },
       "biblio": {
         "volume": "2891",
@@ -44555,6 +44702,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -45052,6 +45200,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4390072906",
         "doi": "https://doi.org/10.1051/e3sconf/202346804004"
@@ -45074,6 +45223,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -45320,19 +45470,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.2346,
+      "fwci": 5.2996,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94895461,
+        "value": 0.94973203,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 92,
-        "max": 97
+        "min": 75,
+        "max": 78
       },
       "biblio": {
         "volume": "468",
@@ -45587,6 +45737,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -45627,6 +45778,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -45660,6 +45812,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -46217,6 +46370,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4390090516",
         "doi": "https://doi.org/10.1051/e3sconf/202346801005"
@@ -46239,6 +46393,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -46560,19 +46715,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.2651,
+      "fwci": 2.3062,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85070493,
+        "value": 0.85601152,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 95
+        "min": 68,
+        "max": 72
       },
       "biblio": {
         "volume": "468",
@@ -46765,6 +46920,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -46805,6 +46961,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -46838,6 +46995,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -47379,1061 +47537,6 @@
       "created_date": "2023-12-22T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4390090434",
-      "doi": "https://doi.org/10.1051/e3sconf/202346802003",
-      "title": "Low sulfidation epithermal gold mineralization at Tambang Sawah, Lebong, Bengkulu Province, Indonesia",
-      "display_name": "Low sulfidation epithermal gold mineralization at Tambang Sawah, Lebong, Bengkulu Province, Indonesia",
-      "alternate_titles": [],
-      "publication_year": 2023,
-      "publication_date": "2023-12-21",
-      "ids": {
-        "openalex": "https://openalex.org/W4390090434",
-        "doi": "https://doi.org/10.1051/e3sconf/202346802003"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1051/e3sconf/202346802003",
-        "doi": "https://doi.org/10.1051/e3sconf/202346802003",
-        "is_oa": true,
-        "landing_page_url": "http://dx.doi.org/10.1051/e3sconf/202346802003",
-        "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
-        "source": {
-          "id": "https://openalex.org/S4210186093",
-          "display_name": "E3S Web of Conferences",
-          "issn_l": "2267-1242",
-          "issn": [
-            "2267-1242",
-            "2555-0403"
-          ],
-          "is_oa": true,
-          "is_in_doaj": true,
-          "is_core": false,
-          "listed_in": [
-            "ddh",
-            "doaj",
-            "jufo-1",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319748",
-          "host_organization_name": "EDP Sciences",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319748",
-            "https://openalex.org/P4310319982"
-          ],
-          "host_organization_lineage_names": [
-            "EDP Sciences",
-            "Science Press"
-          ],
-          "type": "conference"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "E3S Web of Conferences",
-        "raw_type": "journal-article"
-      },
-      "parent_works": [],
-      "lineage": [
-        "https://openalex.org/W4390090434"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "conference-paper",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref",
-        "doaj"
-      ],
-      "open_access": {
-        "is_oa": true,
-        "oa_status": "diamond",
-        "oa_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5056192407",
-            "display_name": "Muhammad Muhsin Al Hakim",
-            "type": null,
-            "orcid": null,
-            "observed_orcids": []
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I165230279",
-              "display_name": "Universitas Gadjah Mada",
-              "ror": "https://ror.org/03ke6d638",
-              "country_code": "ID",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I165230279"
-              ]
-            }
-          ],
-          "countries": [
-            "ID"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Muhammad Muhsin Al Hakim",
-          "raw_affiliation_strings": [
-            "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada",
-              "institution_ids": [
-                "https://openalex.org/I165230279"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5035563229",
-            "display_name": "Arifudin Idrus",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0003-4083-4811",
-            "observed_orcids": [
-              "https://orcid.org/0000-0003-4083-4811"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I165230279",
-              "display_name": "Universitas Gadjah Mada",
-              "ror": "https://ror.org/03ke6d638",
-              "country_code": "ID",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I165230279"
-              ]
-            }
-          ],
-          "countries": [
-            "ID"
-          ],
-          "is_corresponding": true,
-          "contributor_roles": [],
-          "raw_author_name": "Arifudin Idrus",
-          "raw_affiliation_strings": [
-            "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada",
-              "institution_ids": [
-                "https://openalex.org/I165230279"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5040351015",
-            "display_name": "Wiwit Suryanto",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-6275-7880",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-6275-7880"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I165230279",
-              "display_name": "Universitas Gadjah Mada",
-              "ror": "https://ror.org/03ke6d638",
-              "country_code": "ID",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I165230279"
-              ]
-            }
-          ],
-          "countries": [
-            "ID"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Wiwit Suryanto",
-          "raw_affiliation_strings": [
-            "Department of Physics, Faculty of Mathematics and Natural Science, Universitas Gadjah Mada"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Physics, Faculty of Mathematics and Natural Science, Universitas Gadjah Mada",
-              "institution_ids": [
-                "https://openalex.org/I165230279"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [
-        "https://openalex.org/A5035563229"
-      ],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I165230279"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 5.0578,
-      "is_authors_truncated": false,
-      "has_fulltext": true,
-      "cited_by_count": 2,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.9254509,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": true
-      },
-      "cited_by_percentile_year": {
-        "min": 93,
-        "max": 95
-      },
-      "biblio": {
-        "volume": "468",
-        "issue": null,
-        "first_page": "02003",
-        "last_page": "02003"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10001",
-        "display_name": "Geological and Geochemical Analysis",
-        "score": 0.8291000127792358,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1906",
-          "display_name": "Geochemistry and Petrology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10001",
-          "display_name": "Geological and Geochemical Analysis",
-          "score": 0.8291000127792358,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T12157",
-          "display_name": "Geochemistry and Geologic Mapping",
-          "score": 0.0723000019788742,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13442",
-          "display_name": "Geochemistry and Geochronology of Asian Mineral Deposits",
-          "score": 0.06960000097751617,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1906",
-            "display_name": "Geochemistry and Petrology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/lebong",
-          "display_name": "Lebong",
-          "score": 0.7680000066757202
-        },
-        {
-          "id": "https://openalex.org/keywords/bengkulu",
-          "display_name": "Bengkulu",
-          "score": 0.7239999771118164
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrothermal-alteration",
-          "display_name": "hydrothermal alteration",
-          "score": 0.722000002861023
-        },
-        {
-          "id": "https://openalex.org/keywords/quartz-veins",
-          "display_name": "quartz veins",
-          "score": 0.8259999752044678
-        },
-        {
-          "id": "https://openalex.org/keywords/vein-textures",
-          "display_name": "vein textures",
-          "score": 0.5920000076293945
-        },
-        {
-          "id": "https://openalex.org/keywords/sulfide-minerals",
-          "display_name": "sulfide minerals",
-          "score": 0.6959999799728394
-        },
-        {
-          "id": "https://openalex.org/keywords/gold-grade",
-          "display_name": "gold grade",
-          "score": 0.5130000114440918
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C127313418",
-          "wikidata": "https://www.wikidata.org/wiki/Q1069",
-          "display_name": "Geology",
-          "level": 0,
-          "score": 0.8623399138450623
-        },
-        {
-          "id": "https://openalex.org/C17409809",
-          "wikidata": "https://www.wikidata.org/wiki/Q161764",
-          "display_name": "Geochemistry",
-          "level": 1,
-          "score": 0.8013519644737244
-        },
-        {
-          "id": "https://openalex.org/C2776268066",
-          "wikidata": "https://www.wikidata.org/wiki/Q105006",
-          "display_name": "Sphalerite",
-          "level": 3,
-          "score": 0.7652697563171387
-        },
-        {
-          "id": "https://openalex.org/C62074269",
-          "wikidata": "https://www.wikidata.org/wiki/Q191250",
-          "display_name": "Breccia",
-          "level": 2,
-          "score": 0.7207801342010498
-        },
-        {
-          "id": "https://openalex.org/C2781139676",
-          "wikidata": "https://www.wikidata.org/wiki/Q37559",
-          "display_name": "Galena",
-          "level": 4,
-          "score": 0.7125694155693054
-        },
-        {
-          "id": "https://openalex.org/C20209278",
-          "wikidata": "https://www.wikidata.org/wiki/Q781461",
-          "display_name": "Quartz monzonite",
-          "level": 4,
-          "score": 0.6890919208526611
-        },
-        {
-          "id": "https://openalex.org/C2781427754",
-          "wikidata": "https://www.wikidata.org/wiki/Q4789565",
-          "display_name": "Argillic alteration",
-          "level": 4,
-          "score": 0.6702257990837097
-        },
-        {
-          "id": "https://openalex.org/C2776062231",
-          "wikidata": "https://www.wikidata.org/wiki/Q50769",
-          "display_name": "Pyrite",
-          "level": 2,
-          "score": 0.6424186825752258
-        },
-        {
-          "id": "https://openalex.org/C2779870107",
-          "wikidata": "https://www.wikidata.org/wiki/Q43010",
-          "display_name": "Quartz",
-          "level": 2,
-          "score": 0.4934171736240387
-        },
-        {
-          "id": "https://openalex.org/C111696902",
-          "wikidata": "https://www.wikidata.org/wiki/Q6864413",
-          "display_name": "Mineralization (soil science)",
-          "level": 3,
-          "score": 0.4847709536552429
-        },
-        {
-          "id": "https://openalex.org/C195845463",
-          "wikidata": "https://www.wikidata.org/wiki/Q105630",
-          "display_name": "Pegmatite",
-          "level": 2,
-          "score": 0.48293063044548035
-        },
-        {
-          "id": "https://openalex.org/C42787717",
-          "wikidata": "https://www.wikidata.org/wiki/Q42045",
-          "display_name": "Igneous rock",
-          "level": 2,
-          "score": 0.4119825065135956
-        },
-        {
-          "id": "https://openalex.org/C199289684",
-          "wikidata": "https://www.wikidata.org/wiki/Q83353",
-          "display_name": "Mineralogy",
-          "level": 1,
-          "score": 0.38691410422325134
-        },
-        {
-          "id": "https://openalex.org/C192241223",
-          "wikidata": "https://www.wikidata.org/wiki/Q108689",
-          "display_name": "Volcanic rock",
-          "level": 3,
-          "score": 0.15735512971878052
-        },
-        {
-          "id": "https://openalex.org/C34122518",
-          "wikidata": "https://www.wikidata.org/wiki/Q513110",
-          "display_name": "Pluton",
-          "level": 3,
-          "score": 0.08427304029464722
-        },
-        {
-          "id": "https://openalex.org/C77928131",
-          "wikidata": "https://www.wikidata.org/wiki/Q193343",
-          "display_name": "Tectonics",
-          "level": 2,
-          "score": 0.08209866285324097
-        },
-        {
-          "id": "https://openalex.org/C151730666",
-          "wikidata": "https://www.wikidata.org/wiki/Q7205",
-          "display_name": "Paleontology",
-          "level": 1,
-          "score": 0.0
-        },
-        {
-          "id": "https://openalex.org/C159750122",
-          "wikidata": "https://www.wikidata.org/wiki/Q96621023",
-          "display_name": "Soil water",
-          "level": 2,
-          "score": 0.0
-        },
-        {
-          "id": "https://openalex.org/C120806208",
-          "wikidata": "https://www.wikidata.org/wiki/Q8072",
-          "display_name": "Volcano",
-          "level": 2,
-          "score": 0.0
-        },
-        {
-          "id": "https://openalex.org/C159390177",
-          "wikidata": "https://www.wikidata.org/wiki/Q9161265",
-          "display_name": "Soil science",
-          "level": 1,
-          "score": 0.0
-        }
-      ],
-      "mesh": [],
-      "locations_count": 2,
-      "locations": [
-        {
-          "id": "doi:10.1051/e3sconf/202346802003",
-          "doi": "https://doi.org/10.1051/e3sconf/202346802003",
-          "is_oa": true,
-          "landing_page_url": "http://dx.doi.org/10.1051/e3sconf/202346802003",
-          "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
-          "source": {
-            "id": "https://openalex.org/S4210186093",
-            "display_name": "E3S Web of Conferences",
-            "issn_l": "2267-1242",
-            "issn": [
-              "2267-1242",
-              "2555-0403"
-            ],
-            "is_oa": true,
-            "is_in_doaj": true,
-            "is_core": false,
-            "listed_in": [
-              "ddh",
-              "doaj",
-              "jufo-1",
-              "norway-1"
-            ],
-            "host_organization": "https://openalex.org/P4310319748",
-            "host_organization_name": "EDP Sciences",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310319748",
-              "https://openalex.org/P4310319982"
-            ],
-            "host_organization_lineage_names": [
-              "EDP Sciences",
-              "Science Press"
-            ],
-            "type": "conference"
-          },
-          "license": "cc-by",
-          "license_id": "https://openalex.org/licenses/cc-by",
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "E3S Web of Conferences",
-          "raw_type": "journal-article"
-        },
-        {
-          "id": "pmh:oai:doaj.org/article:7875c729185a443885b7c3187a70609f",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://doaj.org/article/7875c729185a443885b7c3187a70609f",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306401280",
-            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "listed_in": [],
-            "host_organization": null,
-            "host_organization_name": null,
-            "host_organization_lineage": [],
-            "host_organization_lineage_names": [],
-            "type": "repository"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "E3S Web of Conferences, Vol 468, p 02003 (2023)",
-          "raw_type": "article"
-        }
-      ],
-      "best_oa_location": {
-        "id": "doi:10.1051/e3sconf/202346802003",
-        "doi": "https://doi.org/10.1051/e3sconf/202346802003",
-        "is_oa": true,
-        "landing_page_url": "http://dx.doi.org/10.1051/e3sconf/202346802003",
-        "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
-        "source": {
-          "id": "https://openalex.org/S4210186093",
-          "display_name": "E3S Web of Conferences",
-          "issn_l": "2267-1242",
-          "issn": [
-            "2267-1242",
-            "2555-0403"
-          ],
-          "is_oa": true,
-          "is_in_doaj": true,
-          "is_core": false,
-          "listed_in": [
-            "ddh",
-            "doaj",
-            "jufo-1",
-            "norway-1"
-          ],
-          "host_organization": "https://openalex.org/P4310319748",
-          "host_organization_name": "EDP Sciences",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310319748",
-            "https://openalex.org/P4310319982"
-          ],
-          "host_organization_lineage_names": [
-            "EDP Sciences",
-            "Science Press"
-          ],
-          "type": "conference"
-        },
-        "license": "cc-by",
-        "license_id": "https://openalex.org/licenses/cc-by",
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "E3S Web of Conferences",
-        "raw_type": "journal-article"
-      },
-      "sustainable_development_goals": [],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": true,
-        "grobid_xml": true
-      },
-      "content_urls": {
-        "pdf": "https://content.openalex.org/works/W4390090434.pdf",
-        "grobid_xml": "https://content.openalex.org/works/W4390090434.grobid-xml"
-      },
-      "referenced_works_count": 6,
-      "referenced_works": [
-        "https://openalex.org/W595159355",
-        "https://openalex.org/W606042804",
-        "https://openalex.org/W649124747",
-        "https://openalex.org/W1979350199",
-        "https://openalex.org/W2073379664",
-        "https://openalex.org/W2938484179"
-      ],
-      "related_works": [
-        "https://openalex.org/W4310244101",
-        "https://openalex.org/W2095066564",
-        "https://openalex.org/W4402099713",
-        "https://openalex.org/W2007184500",
-        "https://openalex.org/W4380304208",
-        "https://openalex.org/W7167486044",
-        "https://openalex.org/W2909522832",
-        "https://openalex.org/W2783118088",
-        "https://openalex.org/W2600250621",
-        "https://openalex.org/W4386792701"
-      ],
-      "abstract_inverted_index": {
-        "The": [
-          0,
-          114
-        ],
-        "Tambang": [
-          1,
-          50
-        ],
-        "Sawah": [
-          2,
-          126
-        ],
-        "area,": [
-          3
-        ],
-        "Lebong,": [
-          4
-        ],
-        "Bengkulu": [
-          5
-        ],
-        "Province,": [
-          6
-        ],
-        "is": [
-          7,
-          21,
-          35,
-          54,
-          98,
-          150
-        ],
-        "geologically": [
-          8
-        ],
-        "located": [
-          9
-        ],
-        "in": [
-          10,
-          105,
-          124,
-          163
-        ],
-        "the": [
-          11,
-          16,
-          27,
-          44,
-          57,
-          70,
-          83,
-          95,
-          125
-        ],
-        "Barisan": [
-          12
-        ],
-        "mountain": [
-          13
-        ],
-        "range": [
-          14
-        ],
-        "and": [
-          15,
-          20,
-          41,
-          61,
-          65,
-          77,
-          112,
-          136,
-          146,
-          165
-        ],
-        "Sumatran": [
-          17
-        ],
-        "fault": [
-          18,
-          72
-        ],
-        "zone": [
-          19
-        ],
-        "composed": [
-          22
-        ],
-        "of": [
-          23,
-          26,
-          43,
-          59,
-          102,
-          141
-        ],
-        "igneous": [
-          24
-        ],
-        "rocks": [
-          25,
-          164
-        ],
-        "Sunda": [
-          28
-        ],
-        "–": [
-          29
-        ],
-        "Banda": [
-          30
-        ],
-        "magmatic": [
-          31
-        ],
-        "arc.": [
-          32
-        ],
-        "This": [
-          33
-        ],
-        "study": [
-          34,
-          96
-        ],
-        "aimed": [
-          36
-        ],
-        "to": [
-          37,
-          86,
-          152,
-          171
-        ],
-        "elucidate": [
-          38
-        ],
-        "geological": [
-          39
-        ],
-        "framework": [
-          40
-        ],
-        "characteristics": [
-          42
-        ],
-        "low": [
-          45,
-          119
-        ],
-        "sulfidation": [
-          46,
-          120
-        ],
-        "epithermal": [
-          47,
-          106,
-          121
-        ],
-        "gold": [
-          48,
-          107,
-          122
-        ],
-        "at": [
-          49,
-          94
-        ],
-        "Sawah.": [
-          51
-        ],
-        "Gold": [
-          52,
-          149,
-          161
-        ],
-        "mineralization": [
-          53
-        ],
-        "hosted": [
-          55
-        ],
-        "by": [
-          56,
-          67
-        ],
-        "lithology": [
-          58
-        ],
-        "granite": [
-          60
-        ],
-        "andesitic": [
-          62
-        ],
-        "breccia": [
-          63
-        ],
-        "rocks,": [
-          64
-        ],
-        "controlled": [
-          66
-        ],
-        "faults,": [
-          68
-        ],
-        "especially": [
-          69
-        ],
-        "Ketahun": [
-          71
-        ],
-        "which": [
-          73,
-          129
-        ],
-        "forms": [
-          74
-        ],
-        "a": [
-          75,
-          99
-        ],
-        "fracture": [
-          76
-        ],
-        "extensional": [
-          78
-        ],
-        "zone.": [
-          79
-        ],
-        "Hydrothermal": [
-          80,
-          91
-        ],
-        "fluid": [
-          81
-        ],
-        "filled": [
-          82
-        ],
-        "structure": [
-          84
-        ],
-        "found": [
-          85,
-          104
-        ],
-        "form": [
-          87
-        ],
-        "gold-bearing": [
-          88
-        ],
-        "quartz": [
-          89,
-          159
-        ],
-        "veins.": [
-          90,
-          160
-        ],
-        "alteration": [
-          92,
-          103
-        ],
-        "recognized": [
-          93
-        ],
-        "area": [
-          97,
-          128
-        ],
-        "typical": [
-          100
-        ],
-        "type": [
-          101
-        ],
-        "deposits,": [
-          108
-        ],
-        "namely,": [
-          109
-        ],
-        "argillic,": [
-          110
-        ],
-        "silicified": [
-          111
-        ],
-        "propylitic.": [
-          113
-        ],
-        "characteristic": [
-          115
-        ],
-        "sulfide": [
-          116
-        ],
-        "minerals": [
-          117
-        ],
-        "are": [
-          118,
-          130
-        ],
-        "deposits": [
-          123
-        ],
-        "Mine": [
-          127
-        ],
-        "found,": [
-          131
-        ],
-        "pyrite,": [
-          132
-        ],
-        "chalcopyrite,": [
-          133
-        ],
-        "covelite,": [
-          134
-        ],
-        "sphalerite": [
-          135
-        ],
-        "galena": [
-          137
-        ],
-        "with": [
-          138,
-          156
-        ],
-        "vein": [
-          139
-        ],
-        "textures": [
-          140
-        ],
-        "colloform": [
-          142
-        ],
-        "banded,": [
-          143
-        ],
-        "cockade-crustiform,": [
-          144
-        ],
-        "moss,": [
-          145
-        ],
-        "brecciated": [
-          147
-        ],
-        "texture.": [
-          148
-        ],
-        "interpreted": [
-          151
-        ],
-        "be": [
-          153
-        ],
-        "coevally": [
-          154
-        ],
-        "deposited": [
-          155
-        ],
-        "sulfides": [
-          157
-        ],
-        "within": [
-          158
-        ],
-        "grade": [
-          162
-        ],
-        "veins": [
-          166
-        ],
-        "varies": [
-          167
-        ],
-        "from": [
-          168
-        ],
-        "0.07": [
-          169
-        ],
-        "ppm": [
-          170
-        ],
-        "21.3": [
-          172
-        ],
-        "ppm.": [
-          173
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390090434",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 2
-        }
-      ],
-      "updated_date": "2026-11-25T09:40:18.809321",
-      "created_date": "2023-12-22T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4390072972",
       "doi": "https://doi.org/10.1051/e3sconf/202346809003",
       "title": "Study Characteristics of a Multipurpose Reactor Building G.A. Siwabessy using Floor Spectral Ratio",
@@ -48441,6 +47544,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4390072972",
         "doi": "https://doi.org/10.1051/e3sconf/202346809003"
@@ -48463,6 +47567,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -48742,19 +47847,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.0949,
+      "fwci": 2.1199,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.80819857,
+        "value": 0.81038625,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 92
+        "min": 63,
+        "max": 68
       },
       "biblio": {
         "volume": "468",
@@ -48998,6 +48103,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -49041,6 +48147,7 @@
             "is_oa": true,
             "is_in_doaj": true,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "ddh",
               "doaj",
@@ -49081,6 +48188,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -49114,6 +48222,7 @@
           "is_oa": true,
           "is_in_doaj": true,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "ddh",
             "doaj",
@@ -49685,6 +48794,1066 @@
       "created_date": "2023-12-22T00:00:00"
     },
     {
+      "id": "https://openalex.org/W4390090434",
+      "doi": "https://doi.org/10.1051/e3sconf/202346802003",
+      "title": "Low sulfidation epithermal gold mineralization at Tambang Sawah, Lebong, Bengkulu Province, Indonesia",
+      "display_name": "Low sulfidation epithermal gold mineralization at Tambang Sawah, Lebong, Bengkulu Province, Indonesia",
+      "alternate_titles": [],
+      "publication_year": 2023,
+      "publication_date": "2023-12-21",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4390090434",
+        "doi": "https://doi.org/10.1051/e3sconf/202346802003"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1051/e3sconf/202346802003",
+        "doi": "https://doi.org/10.1051/e3sconf/202346802003",
+        "is_oa": true,
+        "landing_page_url": "http://dx.doi.org/10.1051/e3sconf/202346802003",
+        "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210186093",
+          "display_name": "E3S Web of Conferences",
+          "issn_l": "2267-1242",
+          "issn": [
+            "2267-1242",
+            "2555-0403"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "ddh",
+            "doaj",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319748",
+          "host_organization_name": "EDP Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319748",
+            "https://openalex.org/P4310319982"
+          ],
+          "host_organization_lineage_names": [
+            "EDP Sciences",
+            "Science Press"
+          ],
+          "type": "conference"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "E3S Web of Conferences",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W4390090434"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "conference-paper",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5056192407",
+            "display_name": "Muhammad Muhsin Al Hakim",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165230279",
+              "display_name": "Universitas Gadjah Mada",
+              "ror": "https://ror.org/03ke6d638",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165230279"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Muhammad Muhsin Al Hakim",
+          "raw_affiliation_strings": [
+            "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada",
+              "institution_ids": [
+                "https://openalex.org/I165230279"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035563229",
+            "display_name": "Arifudin Idrus",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4083-4811",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4083-4811"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165230279",
+              "display_name": "Universitas Gadjah Mada",
+              "ror": "https://ror.org/03ke6d638",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165230279"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Arifudin Idrus",
+          "raw_affiliation_strings": [
+            "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geological Engineering, Faculty of Engineering, Universitas Gadjah Mada",
+              "institution_ids": [
+                "https://openalex.org/I165230279"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5040351015",
+            "display_name": "Wiwit Suryanto",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6275-7880",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6275-7880"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165230279",
+              "display_name": "Universitas Gadjah Mada",
+              "ror": "https://ror.org/03ke6d638",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165230279"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wiwit Suryanto",
+          "raw_affiliation_strings": [
+            "Department of Physics, Faculty of Mathematics and Natural Science, Universitas Gadjah Mada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics, Faculty of Mathematics and Natural Science, Universitas Gadjah Mada",
+              "institution_ids": [
+                "https://openalex.org/I165230279"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5035563229"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I165230279"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 5.0916,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 2,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.92641879,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "cited_by_percentile_year": {
+        "min": 63,
+        "max": 68
+      },
+      "biblio": {
+        "volume": "468",
+        "issue": null,
+        "first_page": "02003",
+        "last_page": "02003"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10001",
+        "display_name": "Geological and Geochemical Analysis",
+        "score": 0.8291000127792358,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1906",
+          "display_name": "Geochemistry and Petrology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10001",
+          "display_name": "Geological and Geochemical Analysis",
+          "score": 0.8291000127792358,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12157",
+          "display_name": "Geochemistry and Geologic Mapping",
+          "score": 0.0723000019788742,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13442",
+          "display_name": "Geochemistry and Geochronology of Asian Mineral Deposits",
+          "score": 0.06960000097751617,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1906",
+            "display_name": "Geochemistry and Petrology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/lebong",
+          "display_name": "Lebong",
+          "score": 0.7680000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/bengkulu",
+          "display_name": "Bengkulu",
+          "score": 0.7239999771118164
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrothermal-alteration",
+          "display_name": "hydrothermal alteration",
+          "score": 0.722000002861023
+        },
+        {
+          "id": "https://openalex.org/keywords/quartz-veins",
+          "display_name": "quartz veins",
+          "score": 0.8259999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/vein-textures",
+          "display_name": "vein textures",
+          "score": 0.5920000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/sulfide-minerals",
+          "display_name": "sulfide minerals",
+          "score": 0.6959999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/gold-grade",
+          "display_name": "gold grade",
+          "score": 0.5130000114440918
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C127313418",
+          "wikidata": "https://www.wikidata.org/wiki/Q1069",
+          "display_name": "Geology",
+          "level": 0,
+          "score": 0.8623399138450623
+        },
+        {
+          "id": "https://openalex.org/C17409809",
+          "wikidata": "https://www.wikidata.org/wiki/Q161764",
+          "display_name": "Geochemistry",
+          "level": 1,
+          "score": 0.8013519644737244
+        },
+        {
+          "id": "https://openalex.org/C2776268066",
+          "wikidata": "https://www.wikidata.org/wiki/Q105006",
+          "display_name": "Sphalerite",
+          "level": 3,
+          "score": 0.7652697563171387
+        },
+        {
+          "id": "https://openalex.org/C62074269",
+          "wikidata": "https://www.wikidata.org/wiki/Q191250",
+          "display_name": "Breccia",
+          "level": 2,
+          "score": 0.7207801342010498
+        },
+        {
+          "id": "https://openalex.org/C2781139676",
+          "wikidata": "https://www.wikidata.org/wiki/Q37559",
+          "display_name": "Galena",
+          "level": 4,
+          "score": 0.7125694155693054
+        },
+        {
+          "id": "https://openalex.org/C20209278",
+          "wikidata": "https://www.wikidata.org/wiki/Q781461",
+          "display_name": "Quartz monzonite",
+          "level": 4,
+          "score": 0.6890919208526611
+        },
+        {
+          "id": "https://openalex.org/C2781427754",
+          "wikidata": "https://www.wikidata.org/wiki/Q4789565",
+          "display_name": "Argillic alteration",
+          "level": 4,
+          "score": 0.6702257990837097
+        },
+        {
+          "id": "https://openalex.org/C2776062231",
+          "wikidata": "https://www.wikidata.org/wiki/Q50769",
+          "display_name": "Pyrite",
+          "level": 2,
+          "score": 0.6424186825752258
+        },
+        {
+          "id": "https://openalex.org/C2779870107",
+          "wikidata": "https://www.wikidata.org/wiki/Q43010",
+          "display_name": "Quartz",
+          "level": 2,
+          "score": 0.4934171736240387
+        },
+        {
+          "id": "https://openalex.org/C111696902",
+          "wikidata": "https://www.wikidata.org/wiki/Q6864413",
+          "display_name": "Mineralization (soil science)",
+          "level": 3,
+          "score": 0.4847709536552429
+        },
+        {
+          "id": "https://openalex.org/C195845463",
+          "wikidata": "https://www.wikidata.org/wiki/Q105630",
+          "display_name": "Pegmatite",
+          "level": 2,
+          "score": 0.48293063044548035
+        },
+        {
+          "id": "https://openalex.org/C42787717",
+          "wikidata": "https://www.wikidata.org/wiki/Q42045",
+          "display_name": "Igneous rock",
+          "level": 2,
+          "score": 0.4119825065135956
+        },
+        {
+          "id": "https://openalex.org/C199289684",
+          "wikidata": "https://www.wikidata.org/wiki/Q83353",
+          "display_name": "Mineralogy",
+          "level": 1,
+          "score": 0.38691410422325134
+        },
+        {
+          "id": "https://openalex.org/C192241223",
+          "wikidata": "https://www.wikidata.org/wiki/Q108689",
+          "display_name": "Volcanic rock",
+          "level": 3,
+          "score": 0.15735512971878052
+        },
+        {
+          "id": "https://openalex.org/C34122518",
+          "wikidata": "https://www.wikidata.org/wiki/Q513110",
+          "display_name": "Pluton",
+          "level": 3,
+          "score": 0.08427304029464722
+        },
+        {
+          "id": "https://openalex.org/C77928131",
+          "wikidata": "https://www.wikidata.org/wiki/Q193343",
+          "display_name": "Tectonics",
+          "level": 2,
+          "score": 0.08209866285324097
+        },
+        {
+          "id": "https://openalex.org/C151730666",
+          "wikidata": "https://www.wikidata.org/wiki/Q7205",
+          "display_name": "Paleontology",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C159750122",
+          "wikidata": "https://www.wikidata.org/wiki/Q96621023",
+          "display_name": "Soil water",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C120806208",
+          "wikidata": "https://www.wikidata.org/wiki/Q8072",
+          "display_name": "Volcano",
+          "level": 2,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C159390177",
+          "wikidata": "https://www.wikidata.org/wiki/Q9161265",
+          "display_name": "Soil science",
+          "level": 1,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.1051/e3sconf/202346802003",
+          "doi": "https://doi.org/10.1051/e3sconf/202346802003",
+          "is_oa": true,
+          "landing_page_url": "http://dx.doi.org/10.1051/e3sconf/202346802003",
+          "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
+          "source": {
+            "id": "https://openalex.org/S4210186093",
+            "display_name": "E3S Web of Conferences",
+            "issn_l": "2267-1242",
+            "issn": [
+              "2267-1242",
+              "2555-0403"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [
+              "ddh",
+              "doaj",
+              "jufo-1",
+              "norway-1"
+            ],
+            "host_organization": "https://openalex.org/P4310319748",
+            "host_organization_name": "EDP Sciences",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310319748",
+              "https://openalex.org/P4310319982"
+            ],
+            "host_organization_lineage_names": [
+              "EDP Sciences",
+              "Science Press"
+            ],
+            "type": "conference"
+          },
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "E3S Web of Conferences",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:7875c729185a443885b7c3187a70609f",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/7875c729185a443885b7c3187a70609f",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "E3S Web of Conferences, Vol 468, p 02003 (2023)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.1051/e3sconf/202346802003",
+        "doi": "https://doi.org/10.1051/e3sconf/202346802003",
+        "is_oa": true,
+        "landing_page_url": "http://dx.doi.org/10.1051/e3sconf/202346802003",
+        "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/105/e3sconf_icstugm2023_02003.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210186093",
+          "display_name": "E3S Web of Conferences",
+          "issn_l": "2267-1242",
+          "issn": [
+            "2267-1242",
+            "2555-0403"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "ddh",
+            "doaj",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319748",
+          "host_organization_name": "EDP Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319748",
+            "https://openalex.org/P4310319982"
+          ],
+          "host_organization_lineage_names": [
+            "EDP Sciences",
+            "Science Press"
+          ],
+          "type": "conference"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "E3S Web of Conferences",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W4390090434.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W4390090434.grobid-xml"
+      },
+      "referenced_works_count": 6,
+      "referenced_works": [
+        "https://openalex.org/W595159355",
+        "https://openalex.org/W606042804",
+        "https://openalex.org/W649124747",
+        "https://openalex.org/W1979350199",
+        "https://openalex.org/W2073379664",
+        "https://openalex.org/W2938484179"
+      ],
+      "related_works": [
+        "https://openalex.org/W4310244101",
+        "https://openalex.org/W2095066564",
+        "https://openalex.org/W4402099713",
+        "https://openalex.org/W2007184500",
+        "https://openalex.org/W4380304208",
+        "https://openalex.org/W7167486044",
+        "https://openalex.org/W2909522832",
+        "https://openalex.org/W2783118088",
+        "https://openalex.org/W2600250621",
+        "https://openalex.org/W4386792701"
+      ],
+      "abstract_inverted_index": {
+        "The": [
+          0,
+          114
+        ],
+        "Tambang": [
+          1,
+          50
+        ],
+        "Sawah": [
+          2,
+          126
+        ],
+        "area,": [
+          3
+        ],
+        "Lebong,": [
+          4
+        ],
+        "Bengkulu": [
+          5
+        ],
+        "Province,": [
+          6
+        ],
+        "is": [
+          7,
+          21,
+          35,
+          54,
+          98,
+          150
+        ],
+        "geologically": [
+          8
+        ],
+        "located": [
+          9
+        ],
+        "in": [
+          10,
+          105,
+          124,
+          163
+        ],
+        "the": [
+          11,
+          16,
+          27,
+          44,
+          57,
+          70,
+          83,
+          95,
+          125
+        ],
+        "Barisan": [
+          12
+        ],
+        "mountain": [
+          13
+        ],
+        "range": [
+          14
+        ],
+        "and": [
+          15,
+          20,
+          41,
+          61,
+          65,
+          77,
+          112,
+          136,
+          146,
+          165
+        ],
+        "Sumatran": [
+          17
+        ],
+        "fault": [
+          18,
+          72
+        ],
+        "zone": [
+          19
+        ],
+        "composed": [
+          22
+        ],
+        "of": [
+          23,
+          26,
+          43,
+          59,
+          102,
+          141
+        ],
+        "igneous": [
+          24
+        ],
+        "rocks": [
+          25,
+          164
+        ],
+        "Sunda": [
+          28
+        ],
+        "–": [
+          29
+        ],
+        "Banda": [
+          30
+        ],
+        "magmatic": [
+          31
+        ],
+        "arc.": [
+          32
+        ],
+        "This": [
+          33
+        ],
+        "study": [
+          34,
+          96
+        ],
+        "aimed": [
+          36
+        ],
+        "to": [
+          37,
+          86,
+          152,
+          171
+        ],
+        "elucidate": [
+          38
+        ],
+        "geological": [
+          39
+        ],
+        "framework": [
+          40
+        ],
+        "characteristics": [
+          42
+        ],
+        "low": [
+          45,
+          119
+        ],
+        "sulfidation": [
+          46,
+          120
+        ],
+        "epithermal": [
+          47,
+          106,
+          121
+        ],
+        "gold": [
+          48,
+          107,
+          122
+        ],
+        "at": [
+          49,
+          94
+        ],
+        "Sawah.": [
+          51
+        ],
+        "Gold": [
+          52,
+          149,
+          161
+        ],
+        "mineralization": [
+          53
+        ],
+        "hosted": [
+          55
+        ],
+        "by": [
+          56,
+          67
+        ],
+        "lithology": [
+          58
+        ],
+        "granite": [
+          60
+        ],
+        "andesitic": [
+          62
+        ],
+        "breccia": [
+          63
+        ],
+        "rocks,": [
+          64
+        ],
+        "controlled": [
+          66
+        ],
+        "faults,": [
+          68
+        ],
+        "especially": [
+          69
+        ],
+        "Ketahun": [
+          71
+        ],
+        "which": [
+          73,
+          129
+        ],
+        "forms": [
+          74
+        ],
+        "a": [
+          75,
+          99
+        ],
+        "fracture": [
+          76
+        ],
+        "extensional": [
+          78
+        ],
+        "zone.": [
+          79
+        ],
+        "Hydrothermal": [
+          80,
+          91
+        ],
+        "fluid": [
+          81
+        ],
+        "filled": [
+          82
+        ],
+        "structure": [
+          84
+        ],
+        "found": [
+          85,
+          104
+        ],
+        "form": [
+          87
+        ],
+        "gold-bearing": [
+          88
+        ],
+        "quartz": [
+          89,
+          159
+        ],
+        "veins.": [
+          90,
+          160
+        ],
+        "alteration": [
+          92,
+          103
+        ],
+        "recognized": [
+          93
+        ],
+        "area": [
+          97,
+          128
+        ],
+        "typical": [
+          100
+        ],
+        "type": [
+          101
+        ],
+        "deposits,": [
+          108
+        ],
+        "namely,": [
+          109
+        ],
+        "argillic,": [
+          110
+        ],
+        "silicified": [
+          111
+        ],
+        "propylitic.": [
+          113
+        ],
+        "characteristic": [
+          115
+        ],
+        "sulfide": [
+          116
+        ],
+        "minerals": [
+          117
+        ],
+        "are": [
+          118,
+          130
+        ],
+        "deposits": [
+          123
+        ],
+        "Mine": [
+          127
+        ],
+        "found,": [
+          131
+        ],
+        "pyrite,": [
+          132
+        ],
+        "chalcopyrite,": [
+          133
+        ],
+        "covelite,": [
+          134
+        ],
+        "sphalerite": [
+          135
+        ],
+        "galena": [
+          137
+        ],
+        "with": [
+          138,
+          156
+        ],
+        "vein": [
+          139
+        ],
+        "textures": [
+          140
+        ],
+        "colloform": [
+          142
+        ],
+        "banded,": [
+          143
+        ],
+        "cockade-crustiform,": [
+          144
+        ],
+        "moss,": [
+          145
+        ],
+        "brecciated": [
+          147
+        ],
+        "texture.": [
+          148
+        ],
+        "interpreted": [
+          151
+        ],
+        "be": [
+          153
+        ],
+        "coevally": [
+          154
+        ],
+        "deposited": [
+          155
+        ],
+        "sulfides": [
+          157
+        ],
+        "within": [
+          158
+        ],
+        "grade": [
+          162
+        ],
+        "veins": [
+          166
+        ],
+        "varies": [
+          167
+        ],
+        "from": [
+          168
+        ],
+        "0.07": [
+          169
+        ],
+        "ppm": [
+          170
+        ],
+        "21.3": [
+          172
+        ],
+        "ppm.": [
+          173
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390090434",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 2
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2023-12-22T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4389313663",
       "doi": "https://doi.org/10.1109/icares60489.2023.10329893",
       "title": "Data Collection Platform Design using LEO Satellite-based LoRa for Disaster Management in Indonesia",
@@ -49692,6 +49861,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-10-26",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4389313663",
         "doi": "https://doi.org/10.1109/icares60489.2023.10329893"
@@ -49711,6 +49881,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319808",
           "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -50010,19 +50181,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6139,
+      "fwci": 2.6074,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89992682,
+        "value": 0.89947575,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 95,
-        "max": 97
+        "min": 80,
+        "max": 82
       },
       "biblio": {
         "volume": null,
@@ -50268,6 +50439,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319808",
             "host_organization_name": "Institute of Electrical and Electronics Engineers",
@@ -50827,6 +50999,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-05-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4379472667",
         "doi": "https://doi.org/10.1088/1742-6596/2498/1/012033"
@@ -50849,6 +51022,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -51076,19 +51250,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.1877,
+      "fwci": 4.2397,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91994726,
+        "value": 0.92127148,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 94
+        "min": 72,
+        "max": 75
       },
       "biblio": {
         "volume": "2498",
@@ -51318,6 +51492,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -51365,6 +51540,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -51689,6 +51865,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4380904177",
         "doi": "https://doi.org/10.1063/5.0128429"
@@ -51712,6 +51889,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "cwts-core",
             "jufo-1",
@@ -51982,19 +52160,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0502,
+      "fwci": 1.0599,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65323036,
+        "value": 0.65847348,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 92
+        "min": 53,
+        "max": 63
       },
       "biblio": {
         "volume": "2705",
@@ -52148,6 +52326,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "cwts-core",
               "jufo-1",
@@ -52543,6 +52722,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4293577124",
         "doi": "https://doi.org/10.1088/1755-1315/1071/1/012020"
@@ -52565,6 +52745,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -52979,6 +53160,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -53021,6 +53203,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -53256,6 +53439,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4293577139",
         "doi": "https://doi.org/10.1088/1755-1315/1071/1/012019"
@@ -53278,6 +53462,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -53633,6 +53818,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -53675,6 +53861,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -53711,14 +53898,13 @@
         "pdf": "https://content.openalex.org/works/W4293577139.pdf",
         "grobid_xml": "https://content.openalex.org/works/W4293577139.grobid-xml"
       },
-      "referenced_works_count": 7,
+      "referenced_works_count": 6,
       "referenced_works": [
         "https://openalex.org/W2149137284",
         "https://openalex.org/W2182831537",
         "https://openalex.org/W2412992710",
         "https://openalex.org/W2883765745",
         "https://openalex.org/W2951246099",
-        "https://openalex.org/W6679544426",
         "https://openalex.org/W7095667227"
       ],
       "related_works": [
@@ -54090,7 +54276,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4293577139",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-03T09:09:56.398399",
       "created_date": "2022-08-30T00:00:00"
     },
     {
@@ -54101,6 +54287,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-07-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4286516543",
         "doi": "https://doi.org/10.1088/1742-6596/2309/1/012008"
@@ -54123,6 +54310,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -54553,19 +54741,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 18.6947,
+      "fwci": 19.0178,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99668752,
+        "value": 0.99676608,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 94,
-        "max": 99
+        "min": 91,
+        "max": 92
       },
       "biblio": {
         "volume": "2309",
@@ -54769,6 +54957,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -54816,6 +55005,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -55303,6 +55493,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-02-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4213112609",
         "doi": "https://doi.org/10.1088/1755-1315/986/1/012025"
@@ -55325,6 +55516,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -55588,19 +55780,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.0216,
+      "fwci": 6.2852,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.95887728,
+        "value": 0.96157365,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 86,
-        "max": 96
+        "min": 76,
+        "max": 78
       },
       "biblio": {
         "volume": "986",
@@ -55879,6 +56071,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -55921,6 +56114,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -56365,6 +56559,7 @@
       "alternate_titles": [],
       "publication_year": 2022,
       "publication_date": "2022-02-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4214561236",
         "doi": "https://doi.org/10.1088/1755-1315/989/1/012023"
@@ -56387,6 +56582,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -57022,6 +57218,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -57064,6 +57261,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -57480,6 +57678,7 @@
       "alternate_titles": [],
       "publication_year": 2025,
       "publication_date": "2025-04-26",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4416626230",
         "doi": "https://doi.org/10.1145/3760622.3760652"
@@ -57499,6 +57698,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319798",
           "host_organization_name": "Association for Computing Machinery",
@@ -58101,6 +58301,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": "https://openalex.org/P4310319798",
             "host_organization_name": "Association for Computing Machinery",
@@ -58135,6 +58336,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": "https://openalex.org/P4310319798",
           "host_organization_name": "Association for Computing Machinery",
@@ -58471,6 +58673,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-10-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4403658132",
         "doi": "https://doi.org/10.1088/1742-6596/2866/1/012063"
@@ -58493,6 +58696,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -59184,6 +59388,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": true,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "anvur-class-a",
               "anvur-scientific",
@@ -59231,6 +59436,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": true,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "anvur-class-a",
             "anvur-scientific",
@@ -59861,6 +60067,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4401036988",
         "doi": "https://doi.org/10.3997/2214-4609.202471081"
@@ -59880,6 +60087,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -60695,6 +60903,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -60714,8 +60923,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 0.651199996471405
         }
       ],
@@ -61000,6 +61209,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4406189151",
         "doi": "https://doi.org/10.3997/2214-4609.202472081"
@@ -61019,6 +61229,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -61834,6 +62045,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -61853,8 +62065,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 0.651199996471405
         }
       ],
@@ -62139,6 +62351,7 @@
       "alternate_titles": [],
       "publication_year": 2024,
       "publication_date": "2024-01-01",
+      "publication_date_precision": "year",
       "ids": {
         "openalex": "https://openalex.org/W4411521539",
         "doi": "https://doi.org/10.36487/acg_repo/2435_q-03"
@@ -62158,6 +62371,7 @@
           "is_oa": false,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [],
           "host_organization": null,
           "host_organization_name": null,
@@ -62555,6 +62769,7 @@
             "is_oa": false,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [],
             "host_organization": null,
             "host_organization_name": null,
@@ -62574,13 +62789,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Clean water and sanitation",
           "id": "https://metadata.un.org/sdg/6",
+          "display_name": "Clean water and sanitation",
           "score": 0.6618000268936157
         },
         {
-          "display_name": "Industry, innovation and infrastructure",
           "id": "https://metadata.un.org/sdg/9",
+          "display_name": "Industry, innovation and infrastructure",
           "score": 0.5378999710083008
         }
       ],
@@ -63185,6 +63400,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-09-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4387346698",
         "doi": "https://doi.org/10.1088/1755-1315/1245/1/012026"
@@ -63207,6 +63423,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -63769,19 +63986,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2009,
+      "fwci": 4.2397,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.9207007,
+        "value": 0.92127148,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 87,
-        "max": 97
+        "min": 72,
+        "max": 75
       },
       "biblio": {
         "volume": "1245",
@@ -63983,6 +64200,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -64025,6 +64243,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -64599,6 +64818,7 @@
       "alternate_titles": [],
       "publication_year": 2023,
       "publication_date": "2023-08-01",
+      "publication_date_precision": "day",
       "ids": {
         "openalex": "https://openalex.org/W4386970357",
         "doi": "https://doi.org/10.1088/1755-1315/1227/1/012032"
@@ -64621,6 +64841,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
@@ -65223,19 +65444,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.2468,
+      "fwci": 5.2996,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94902549,
+        "value": 0.94973203,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 96,
-        "max": 97
+        "min": 75,
+        "max": 78
       },
       "biblio": {
         "volume": "1227",
@@ -65453,6 +65674,7 @@
             "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
+            "is_suspected_hijacked": false,
             "listed_in": [
               "norway-1",
               "vabb-shw"
@@ -65495,6 +65717,7 @@
           "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
+          "is_suspected_hijacked": false,
           "listed_in": [
             "norway-1",
             "vabb-shw"
