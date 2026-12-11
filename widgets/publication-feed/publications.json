@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-11",
   "start_year": 2022,
   "mode": "live_fetch",
   "authors": [
@@ -281,6 +281,154 @@
     }
   ],
   "publications": [
+    {
+      "id": "https://openalex.org/W7241969207",
+      "title": "SEISMIC EVENTS DETECTION AND CLASSIFICATION USING STA-LTA WITH LONG SHORT-TERM MEMORY (LSTM) ALGORITHM",
+      "publication_date": "2026-11-30",
+      "journal": "ASEAN Engineering Journal",
+      "all_authors": [
+        "Fridy Mandita",
+        "Ahmad Ashari",
+        "Moh Edi Wibowo",
+        "Wiwit Suryanto"
+      ],
+      "staff": [
+        "Wiwit Suryanto"
+      ],
+      "staff_author_names": [
+        "Wiwit Suryanto"
+      ],
+      "biblio": {
+        "volume": "16",
+        "issue": "4",
+        "first_page": "927",
+        "last_page": "934"
+      },
+      "url": "https://doi.org/10.11113/aej.v16.23424",
+      "doi": "https://doi.org/10.11113/aej.v16.23424",
+      "rankings": [
+        {
+          "label": "Q4",
+          "system": "SCImago SJR best quartile",
+          "year": 2026,
+          "evidence_year": 2025,
+          "assumed": true,
+          "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=21100932721&tip=sid"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7235866332",
+      "title": "Structural controls on permeability and fluid circulation in the Dieng volcanic geothermal system, Indonesia: Insights from geological-3D structural modelling, stress analysis, and fault reactivation assessment",
+      "publication_date": "2026-11-19",
+      "journal": "Geothermics",
+      "all_authors": [
+        "Hurien Helmi",
+        "Agung Harijoko",
+        "Mochamad Nukman",
+        "Haryo Edi Wibowo",
+        "Dwa Desa Warnana",
+        "Asep Saepuloh",
+        "Kadek Hendrawan Palgunadi",
+        "Gayatri Indah Marliyani"
+      ],
+      "staff": [
+        "Mochamad Nukman"
+      ],
+      "staff_author_names": [
+        "Mochamad Nukman"
+      ],
+      "biblio": {
+        "volume": "143",
+        "issue": null,
+        "first_page": "103894",
+        "last_page": "103894"
+      },
+      "url": "https://doi.org/10.1016/j.geothermics.2026.103894",
+      "doi": "https://doi.org/10.1016/j.geothermics.2026.103894",
+      "rankings": [
+        {
+          "label": "Q1",
+          "system": "SCImago SJR best quartile",
+          "year": 2026,
+          "evidence_year": 2025,
+          "assumed": true,
+          "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=22645&tip=sid"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7223296549",
+      "title": "Three‑Dimensional Gravity Inversion and Horizontal‑Derivative Analysis for Regional Structural and Density‑Domain Characterization of the Southern Mountain Zone, East Java, Indonesia",
+      "publication_date": "2026-10-23",
+      "journal": "Annals of Geophysics",
+      "all_authors": [
+        "Ajimas Pascaning Setiahadiwibowo",
+        "Sismanto",
+        "Salahuddin Husein"
+      ],
+      "staff": [
+        "Sismanto"
+      ],
+      "staff_author_names": [
+        "Sismanto"
+      ],
+      "biblio": {
+        "volume": "69",
+        "issue": null,
+        "first_page": "T673",
+        "last_page": "T673"
+      },
+      "url": "https://doi.org/10.4401/ag-9581",
+      "doi": "https://doi.org/10.4401/ag-9581",
+      "rankings": [
+        {
+          "label": "Q2",
+          "system": "SCImago SJR best quartile",
+          "year": 2026,
+          "evidence_year": 2025,
+          "assumed": true,
+          "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=27426&tip=sid"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7214158930",
+      "title": "Interpretation of gravity data of the Bromo-Tengger Volcanic Complex based on geostatistical analysis",
+      "publication_date": "2026-09-24",
+      "journal": "Annals of Geophysics",
+      "all_authors": [
+        "Anik Hilyah",
+        "Sismanto",
+        "Mochamad Nukman"
+      ],
+      "staff": [
+        "Mochamad Nukman",
+        "Sismanto"
+      ],
+      "staff_author_names": [
+        "Mochamad Nukman",
+        "Sismanto"
+      ],
+      "biblio": {
+        "volume": "69",
+        "issue": "5",
+        "first_page": "V557",
+        "last_page": "V557"
+      },
+      "url": "https://doi.org/10.4401/ag-9559",
+      "doi": "https://doi.org/10.4401/ag-9559",
+      "rankings": [
+        {
+          "label": "Q2",
+          "system": "SCImago SJR best quartile",
+          "year": 2026,
+          "evidence_year": 2025,
+          "assumed": true,
+          "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=27426&tip=sid"
+        }
+      ]
+    },
     {
       "id": "https://openalex.org/W7213672666",
       "title": "Space Weather-Induced Charging in The Garuda-1 Satellite Power Failure",
@@ -656,6 +804,46 @@
           "evidence_year": 2024,
           "assumed": true,
           "evidence_url": "https://kniznica.umb.sk/app/cmsFile.php?ID=21739&disposition=i"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414396541",
+      "title": "Lithium enrichment in high radiogenic geothermal systems originating from lithospheric water due to water-rock interactions",
+      "publication_date": "2025-09-22",
+      "journal": "Geothermics",
+      "all_authors": [
+        "Rahmat Nawi Siregar",
+        "Sismanto",
+        "Kuwat Trıyana",
+        "Agung Harijoko",
+        "Mochamad Iqbal",
+        "Ganesha Antarnusa",
+        "Fredi Ganda Putra",
+        "Rofiqul Umam"
+      ],
+      "staff": [
+        "Sismanto"
+      ],
+      "staff_author_names": [
+        "Sismanto"
+      ],
+      "biblio": {
+        "volume": "134",
+        "issue": null,
+        "first_page": "103499",
+        "last_page": "103499"
+      },
+      "url": "https://doi.org/10.1016/j.geothermics.2025.103499",
+      "doi": "https://doi.org/10.1016/j.geothermics.2025.103499",
+      "rankings": [
+        {
+          "label": "Q1",
+          "system": "SCImago SJR best quartile",
+          "year": 2025,
+          "evidence_year": 2025,
+          "assumed": false,
+          "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=22645&tip=sid"
         }
       ]
     },

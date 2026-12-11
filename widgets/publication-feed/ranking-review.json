@@ -1,0 +1,852 @@
+{
+  "checked_on": "2026-12-11",
+  "sources": [
+    {
+      "url": "https://www.scimagojr.com/journalrank.php?year=2022&out=xls",
+      "status": "unavailable_or_unverified",
+      "reason": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.scimagojr.com/journalrank.php?year=2023&out=xls",
+      "status": "unavailable_or_unverified",
+      "reason": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.scimagojr.com/journalrank.php?year=2024&out=xls",
+      "status": "unavailable_or_unverified",
+      "reason": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.scimagojr.com/journalrank.php?year=2025&out=xls",
+      "status": "unavailable_or_unverified",
+      "reason": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://jrisetgeotam.brin.go.id/index.php/jrisgeotam/index",
+      "status": "verified",
+      "records": 1
+    }
+  ],
+  "review": [
+    {
+      "journal": "Acta Geophysica",
+      "issn": "00015725",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth and Planetary Science Letters",
+      "issn": "0012821X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geofísica Internacional",
+      "issn": "00167169",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Lithos",
+      "issn": "00244937",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Indonesian Journal of Geography",
+      "issn": "00249521",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Microchimica Acta",
+      "issn": "00263672",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geology",
+      "issn": "00917613",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Atom Indonesia",
+      "issn": "01261568",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Sains Malaysiana",
+      "issn": "01266039",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Rekayasa",
+      "issn": "02166631",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Bulletin of Volcanology",
+      "issn": "02588900",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Rudarsko-geološko-naftni zbornik",
+      "issn": "03534529",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Annals of Geophysics",
+      "issn": "03652556",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Geochemical Exploration",
+      "issn": "03756742",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Carbonates and Evaporites",
+      "issn": "08912556",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Seismological Research Letters",
+      "issn": "08950695",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "European Respiratory Journal",
+      "issn": "09031936",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Artificial Intelligence in Medicine",
+      "issn": "09333657",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geosciences Journal",
+      "issn": "12264806",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth Planets and Space",
+      "issn": "13438832",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Atmospheric and Solar-Terrestrial Physics",
+      "issn": "13646826",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Asian Earth Sciences",
+      "issn": "13679120",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Seismology",
+      "issn": "13834649",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth and Planetary Science Letters",
+      "issn": "1385013X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Malaysian Journal of Science",
+      "issn": "13943065",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "European Respiratory Journal",
+      "issn": "13993003",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Fisika Indonesia",
+      "issn": "14102994",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Pertanian Agros",
+      "issn": "14110172",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Bulletin of Volcanology",
+      "issn": "14320819",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Stochastic Environmental Research and Risk Assessment",
+      "issn": "14363240",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Stochastic Environmental Research and Risk Assessment",
+      "issn": "14363259",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Microchimica Acta",
+      "issn": "14365073",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "IIUM Engineering Journal",
+      "issn": "1511788X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Revista Brasileira de Geomorfologia",
+      "issn": "15191540",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Atmospheric Science Letters",
+      "issn": "1530261X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Natural hazards and earth system sciences",
+      "issn": "15618633",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Seismology",
+      "issn": "1573157X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geosciences Journal",
+      "issn": "15987477",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Natural hazards and earth system sciences",
+      "issn": "16849981",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Environment and Natural Resources Journal",
+      "issn": "16865456",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Geophysics",
+      "issn": "1687885X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Geophysics",
+      "issn": "16878868",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Design & Nature and Ecodynamics",
+      "issn": "17557437",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Design & Nature and Ecodynamics",
+      "issn": "17557445",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Engineering Science and Technology Review",
+      "issn": "17912377",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Engineering Science and Technology Review",
+      "issn": "17919320",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Rudarsko-geološko-naftni zbornik",
+      "issn": "18490409",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Fisika dan Aplikasinya",
+      "issn": "1858036X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Lithos",
+      "issn": "18726143",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Artificial Intelligence in Medicine",
+      "issn": "18732860",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Carbonates and Evaporites",
+      "issn": "18785212",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Asian Earth Sciences",
+      "issn": "18785786",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Geochemical Exploration",
+      "issn": "18791689",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Atmospheric and Solar-Terrestrial Physics",
+      "issn": "18791824",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Applied Geophysics",
+      "issn": "18791859",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geothermics",
+      "issn": "18793576",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth Planets and Space",
+      "issn": "18805981",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Acta Geophysica",
+      "issn": "18956572",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Acta Geophysica",
+      "issn": "18957455",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Seismological Research Letters",
+      "issn": "19382057",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geology",
+      "issn": "19432682",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Mathematical and Fundamental Sciences",
+      "issn": "19783043",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Engineering and Technological Sciences",
+      "issn": "19783051",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jàmbá Journal of Disaster Risk Studies",
+      "issn": "19961421",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Scientific Reports",
+      "issn": "20452322",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Remote Sensing",
+      "issn": "20724292",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jàmbá Journal of Disaster Risk Studies",
+      "issn": "2072845X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Applied Geology",
+      "issn": "20865104",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Penelitian Fisika dan Aplikasinya (JPFA)",
+      "issn": "20879946",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Aceh International Journal of Science and Technology",
+      "issn": "20889860",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "INDONESIAN JOURNAL OF APPLIED PHYSICS",
+      "issn": "20890133",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Scientific Contributions Oil and Gas",
+      "issn": "20893361",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Lembaran Publikasi Minyak dan Gas Bumi",
+      "issn": "20893396",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth and Planetary Physics",
+      "issn": "20963955",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth and Planetary Physics",
+      "issn": "20976860",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Geomate",
+      "issn": "21862982",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Geomate",
+      "issn": "21862990",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Evergreen",
+      "issn": "21890420",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Food Measurement & Characterization",
+      "issn": "21934126",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Food Measurement & Characterization",
+      "issn": "21934134",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geoscience Letters",
+      "issn": "21964092",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Results in Earth Sciences",
+      "issn": "22117148",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Revista Brasileira de Geomorfologia",
+      "issn": "22365664",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Komputika Jurnal Sistem Komputer",
+      "issn": "22529039",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Obstetrics & Gynecology Science",
+      "issn": "22878572",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Obstetrics & Gynecology Science",
+      "issn": "22878580",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "IIUM Engineering Journal",
+      "issn": "22897860",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Frontiers in Earth Science",
+      "issn": "22966463",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "POSITRON",
+      "issn": "23014970",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Kuwait Journal of Science",
+      "issn": "23074108",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Kuwait Journal of Science",
+      "issn": "23074116",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Earth and Space Science",
+      "issn": "23335084",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Mathematical and Fundamental Sciences",
+      "issn": "23375760",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Engineering and Technological Sciences",
+      "issn": "23375779",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Engineering and Technological Sciences",
+      "issn": "23385502",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Mathematical and Fundamental Sciences",
+      "issn": "23385510",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Degraded and Mining Lands Management",
+      "issn": "2339076X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Makara Journal of Science",
+      "issn": "23391995",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Remote Sensing Applications Society and Environment",
+      "issn": "23529385",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Indonesian Journal of Geography",
+      "issn": "23549114",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Indonesian Journal on Geoscience",
+      "issn": "23559306",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Indonesian Journal on Geoscience",
+      "issn": "23559314",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Makara Journal of Science",
+      "issn": "23560851",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "JGE (Jurnal Geofisika Eksplorasi)",
+      "issn": "23561599",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Atom Indonesia",
+      "issn": "23565322",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Sustainable Water Resources Management",
+      "issn": "23635037",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Sustainable Water Resources Management",
+      "issn": "23635045",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Mathematical Modelling and Engineering Problems",
+      "issn": "23690739",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Mathematical Modelling and Engineering Problems",
+      "issn": "23690747",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "npj Science of Food",
+      "issn": "23968370",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "npj Digital Medicine",
+      "issn": "23986352",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Penelitian Pendidikan IPA",
+      "issn": "2407795X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Environment and Natural Resources Journal",
+      "issn": "24082384",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Iraqi Geological Journal",
+      "issn": "24146064",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Evergreen",
+      "issn": "24325953",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Penelitian Pendidikan IPA",
+      "issn": "24602582",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Fisika dan Aplikasinya",
+      "issn": "24604682",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Geosaintek",
+      "issn": "24609072",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Penelitian Fisika dan Aplikasinya (JPFA)",
+      "issn": "24771775",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Geofisika",
+      "issn": "24776084",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "INDONESIAN JOURNAL OF APPLIED PHYSICS",
+      "issn": "24776416",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "KURVATEK",
+      "issn": "24777870",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Degraded and Mining Lands Management",
+      "issn": "25022458",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Applied Geology",
+      "issn": "25022822",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Geosaintek",
+      "issn": "25023659",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Aceh International Journal of Science and Technology",
+      "issn": "25032348",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Rekayasa",
+      "issn": "25276964",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Pertanian Agros",
+      "issn": "25281488",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "KURVATEK",
+      "issn": "25282670",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Scientific Contributions Oil and Gas",
+      "issn": "25410520",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Marine Engineering Innovation and Research",
+      "issn": "25415972",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Marine Engineering Innovation and Research",
+      "issn": "25481479",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Kappa Journal",
+      "issn": "25492950",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "POSITRON",
+      "issn": "2549936X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Fisika Indonesia",
+      "issn": "25798820",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Lembaran Publikasi Minyak dan Gas Bumi",
+      "issn": "25980300",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Malaysian Journal of Science",
+      "issn": "26008688",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Indonesian Journal of Laboratory",
+      "issn": "26551624",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Komputika Jurnal Sistem Komputer",
+      "issn": "26553198",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Indonesian Journal of Laboratory",
+      "issn": "26554887",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Iraqi Geological Journal",
+      "issn": "26638754",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Quaternary Science Advances",
+      "issn": "26660334",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "JGE (Jurnal Geofisika Eksplorasi)",
+      "issn": "26856182",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Physics Education Research Journal",
+      "issn": "26856190",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "FIDELITY Jurnal Teknik Elektro",
+      "issn": "26863642",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "FIDELITY Jurnal Teknik Elektro",
+      "issn": "26863650",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Physics Education Research Journal",
+      "issn": "27147746",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+      "issn": "2722256X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+      "issn": "27222578",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "HighTech and Innovation Journal",
+      "issn": "27239535",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Sains Malaysiana",
+      "issn": "27350118",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Inovasi Penelitian dan Pembelajaran Fisika",
+      "issn": "2746170X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Jurnal Inovasi Penelitian dan Pembelajaran Fisika",
+      "issn": "27463796",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geosystems and Geoenvironment",
+      "issn": "27728838",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Trends in Sciences",
+      "issn": "27740226",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "INSOLOGI Jurnal Sains dan Teknologi",
+      "issn": "28284984",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "INSOLOGI Jurnal Sains dan Teknologi",
+      "issn": "28284992",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Hydrological and Environmental for Sustainability",
+      "issn": "28285050",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "International Journal of Hydrological and Environmental for Sustainability",
+      "issn": "28286405",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Proceeding International Conference on Religion Science and Education",
+      "issn": "28288467",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Proceeding International Conference on Religion Science and Education",
+      "issn": "28293355",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Geofísica Internacional",
+      "issn": "2954436X",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Industrial and Mechanical Engineering",
+      "issn": "30327717",
+      "reason": "No verified ranking in current window"
+    },
+    {
+      "journal": "Journal of Industrial and Mechanical Engineering",
+      "issn": "30327857",
+      "reason": "No verified ranking in current window"
+    }
+  ]
+}
