@@ -13,12 +13,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Test collector
-        run: python -m unittest discover -s scripts -p test_publication_feed.py
+        run: |
+          python -m unittest discover -s scripts -p test_publication_feed.py
+          python -m unittest discover -s scripts -p test_journal_rankings.py
+          python -m unittest discover -s scripts -p test_publication_automation.py
       - name: Collect and build
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -26,11 +29,15 @@ jobs:
           mkdir -p widgets/publication-feed/research
           python scripts/update_publication_feed.py
           python automation/publication-feed/publish.py
+      - name: Report collection and display coverage
+        run: python automation/publication-feed/report.py
       - name: Save successful update
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add public/publications-display.json widgets/publication-feed/publications.json widgets/publication-feed/coverage.json widgets/publication-feed/review.json widgets/publication-feed/publication-feed-wordpress.html widgets/publication-feed/preview.html pages-v2/publikasi-jurnal/01-publications-wordpress.html pages-v2/publikasi-jurnal/preview.html
+          git add widgets/publication-feed/journal-rankings.json widgets/publication-feed/ranking-review.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh publication data'
+          git pull --rebase --autostash
           git push
