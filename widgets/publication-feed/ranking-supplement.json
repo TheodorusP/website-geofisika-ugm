@@ -48,5 +48,72 @@
     "note": "Official certificate 164/E/KPT/2021: Sinta 1 from Volume 6(1), 2021 through Volume 10(4), 2025. Publisher corroborates decree at https://sciencetechindonesia.com/index.php/jsti . The 2026 rank is assumed by user policy, not independently verified accreditation renewal. Extended only to earlier complete calendar years explicitly covered by the existing decree/certificate. No backwards extrapolation of a later ranking.",
     "verified": true,
     "checked_on": "2026-10-26"
+  },
+  {
+    "journal": "Annals of Geophysics",
+    "issns": [
+      "1593-5213",
+      "2037-416X"
+    ],
+    "rank": "Q3",
+    "system": "SCImago SJR best quartile",
+    "years": [
+      2022,
+      2023
+    ],
+    "verified": true,
+    "checked_on": "2026-12-11",
+    "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=27426&tip=sid",
+    "note": "Manually verified against the official SCImago journal profile and explicit annual quartile data. Latest verified prior-year evidence may be used by the existing selector; no 2026 ranking is asserted."
+  },
+  {
+    "journal": "Annals of Geophysics",
+    "issns": [
+      "1593-5213",
+      "2037-416X"
+    ],
+    "rank": "Q2",
+    "system": "SCImago SJR best quartile",
+    "years": [
+      2024,
+      2025
+    ],
+    "verified": true,
+    "checked_on": "2026-12-11",
+    "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=27426&tip=sid",
+    "note": "Manually verified against the official SCImago journal profile and explicit annual quartile data. Latest verified prior-year evidence may be used by the existing selector; no 2026 ranking is asserted."
+  },
+  {
+    "journal": "Geothermics",
+    "issns": [
+      "0375-6505"
+    ],
+    "rank": "Q1",
+    "system": "SCImago SJR best quartile",
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "verified": true,
+    "checked_on": "2026-12-11",
+    "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=22645&tip=sid",
+    "note": "Manually verified against the official SCImago journal profile and explicit annual quartile data. Latest verified prior-year evidence may be used by the existing selector; no 2026 ranking is asserted."
+  },
+  {
+    "journal": "ASEAN Engineering Journal",
+    "issns": [
+      "2586-9159"
+    ],
+    "rank": "Q4",
+    "system": "SCImago SJR best quartile",
+    "years": [
+      2025
+    ],
+    "verified": true,
+    "checked_on": "2026-12-11",
+    "evidence_url": "https://www.scimagojr.com/journalsearch.php?clean=0&q=21100932721&tip=sid",
+    "note": "Manually verified against the official SCImago journal profile and explicit annual quartile data. Latest verified prior-year evidence may be used by the existing selector; no 2026 ranking is asserted."
   }
 ]

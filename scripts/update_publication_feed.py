@@ -160,6 +160,7 @@ def select_works(works, authors, rankings, as_of):
             reason = 'missing_article_link'
         if reason:
             review.append({'id': wid, 'title': work.get('title'), 'reason': reason, 'staff': names,
+                           'publication_date': date_value, 'doi': doi,
                            'journal': source.get('display_name'), 'issns': source.get('issn') or []})
             continue
         key = doi or 'title:' + re.sub(r'\W+', '', (work.get('title') or '').lower()) + ':' + str(published.year)
