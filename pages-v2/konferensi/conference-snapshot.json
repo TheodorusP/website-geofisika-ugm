@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-14",
   "works": [
     {
       "id": "https://openalex.org/W4390072844",
@@ -480,13 +480,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.1798,
+      "fwci": 3.0468,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88301608,
+        "value": 0.87755876,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -502,6 +502,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -838,9 +840,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 01001 (2023)",
           "raw_type": "article"
         }
@@ -891,8 +893,8 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5142999887466431,
           "display_name": "Sustainable cities and communities",
+          "score": 0.5142999887466431,
           "id": "https://metadata.un.org/sdg/11"
         }
       ],
@@ -1415,7 +1417,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -1472,8 +1474,7 @@
         {
           "id": "https://openalex.org/W4415101777",
           "display_name": "The 10th International Conference on Science and Technology (ICST)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -1783,6 +1784,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -2139,8 +2142,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -2644,7 +2647,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415117326",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-14T00:00:00"
     },
     {
@@ -2699,8 +2702,7 @@
         {
           "id": "https://openalex.org/W4413978160",
           "display_name": "2025 International Seminar on Intelligent Technology and Its Applications (ISITIA)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -2743,6 +2745,16 @@
               "lineage": [
                 "https://openalex.org/I165230279"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4387154144",
+              "display_name": "National Research and Innovation Agency",
+              "ror": "https://ror.org/02hmjzt55",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4387154144"
+              ]
             }
           ],
           "countries": [
@@ -2752,10 +2764,17 @@
           "contributor_roles": [],
           "raw_author_name": "Suraina",
           "raw_affiliation_strings": [
+            "Research Center for Space, National Research and Innovation Agency (BRIN), Bandung, Indonesia",
             "Universitas Gadjah Mada (UGM),Faculty of Mathematics and Natural Sciences,Department of Physics,Yogyakarta,Indonesia"
           ],
           "raw_orcid": null,
           "affiliations": [
+            {
+              "raw_affiliation_string": "Research Center for Space, National Research and Innovation Agency (BRIN), Bandung, Indonesia",
+              "institution_ids": [
+                "https://openalex.org/I4387154144"
+              ]
+            },
             {
               "raw_affiliation_string": "Universitas Gadjah Mada (UGM),Faculty of Mathematics and Natural Sciences,Department of Physics,Yogyakarta,Indonesia",
               "institution_ids": [
@@ -2872,6 +2891,16 @@
               "lineage": [
                 "https://openalex.org/I4387154144"
               ]
+            },
+            {
+              "id": "https://openalex.org/I862893732",
+              "display_name": "Telkom University",
+              "ror": "https://ror.org/0004wsx81",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I862893732"
+              ]
             }
           ],
           "countries": [
@@ -2881,7 +2910,8 @@
           "contributor_roles": [],
           "raw_author_name": "Prayitno Abadi",
           "raw_affiliation_strings": [
-            "National Research and Innovation Agency (BRIN),Research Center for Climate and Atmosphere,Bandung,Indonesia"
+            "National Research and Innovation Agency (BRIN),Research Center for Climate and Atmosphere,Bandung,Indonesia",
+            "School of Electrical Engineering, Telkom University, Kab. Bandung, Indonesia"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -2890,13 +2920,19 @@
               "institution_ids": [
                 "https://openalex.org/I4387154144"
               ]
+            },
+            {
+              "raw_affiliation_string": "School of Electrical Engineering, Telkom University, Kab. Bandung, Indonesia",
+              "institution_ids": [
+                "https://openalex.org/I862893732"
+              ]
             }
           ]
         }
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 2,
+      "institutions_distinct_count": 3,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
@@ -2920,6 +2956,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -3180,8 +3218,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 30,
@@ -3757,7 +3795,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413978936",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -3818,8 +3856,7 @@
         {
           "id": "https://openalex.org/W4399345425",
           "display_name": "Proceedings of the International Conference on Radioscience, Equatorial Atmospheric Science and Environment and Humanosphere Science: INCREASE 2023, 21–22 Nov, Indonesia",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -3907,6 +3944,17 @@
               ]
             },
             {
+              "id": "https://openalex.org/I4405259084",
+              "display_name": "Organisasi Riset Kebumian dan Maritim",
+              "ror": "https://ror.org/01q4tpx91",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405259084"
+              ]
+            },
+            {
               "id": "https://openalex.org/I862893732",
               "display_name": "Telkom University",
               "ror": "https://ror.org/0004wsx81",
@@ -3932,7 +3980,8 @@
             {
               "raw_affiliation_string": "Research Organization for Earth Sciences and Maritime, National Research and Innovation Agency, Jakarta, Indonesia",
               "institution_ids": [
-                "https://openalex.org/I4387154144"
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405259084"
               ]
             },
             {
@@ -4051,6 +4100,17 @@
               "lineage": [
                 "https://openalex.org/I4387154144"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4405260269",
+              "display_name": "Organisasi Riset Penerbangan dan Antariksa",
+              "ror": "https://ror.org/03gh4w223",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405260269"
+              ]
             }
           ],
           "countries": [
@@ -4067,7 +4127,8 @@
             {
               "raw_affiliation_string": "Research Organization for Aeronautics and Space, National Research and Innovation Agency, Jakarta, Indonesia",
               "institution_ids": [
-                "https://openalex.org/I4387154144"
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405260269"
               ]
             }
           ]
@@ -4094,6 +4155,17 @@
               "lineage": [
                 "https://openalex.org/I4387154144"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4405260269",
+              "display_name": "Organisasi Riset Penerbangan dan Antariksa",
+              "ror": "https://ror.org/03gh4w223",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405260269"
+              ]
             }
           ],
           "countries": [
@@ -4110,7 +4182,8 @@
             {
               "raw_affiliation_string": "Research Organization for Aeronautics and Space, National Research and Innovation Agency, Jakarta, Indonesia",
               "institution_ids": [
-                "https://openalex.org/I4387154144"
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405260269"
               ]
             }
           ]
@@ -4137,6 +4210,17 @@
               "lineage": [
                 "https://openalex.org/I4387154144"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4405260269",
+              "display_name": "Organisasi Riset Penerbangan dan Antariksa",
+              "ror": "https://ror.org/03gh4w223",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405260269"
+              ]
             }
           ],
           "countries": [
@@ -4153,7 +4237,8 @@
             {
               "raw_affiliation_string": "Research Organization for Aeronautics and Space, National Research and Innovation Agency, Jakarta, Indonesia",
               "institution_ids": [
-                "https://openalex.org/I4387154144"
+                "https://openalex.org/I4387154144",
+                "https://openalex.org/I4405260269"
               ]
             }
           ]
@@ -4290,7 +4375,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 5,
       "corresponding_author_ids": [
         "https://openalex.org/A5079047335"
       ],
@@ -4299,19 +4384,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.7515,
+      "fwci": 3.6701,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89110994,
+        "value": 0.89198966,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 65,
-        "max": 71
+        "min": 64,
+        "max": 70
       },
       "biblio": {
         "volume": null,
@@ -4321,6 +4406,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -4620,7 +4707,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2024-06-05T00:00:00"
     },
     {
@@ -5084,6 +5171,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -5410,9 +5499,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 01006 (2023)",
           "raw_type": "article"
         }
@@ -5978,7 +6067,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4390073150",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -6041,8 +6130,7 @@
         {
           "id": "https://openalex.org/W7238662459",
           "display_name": "THE 3RD INTERNATIONAL CONFERENCE ON PHYSICAL INSTRUMENTATION AND ADVANCED MATERIALS (ICPIAM) 2021",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -6176,6 +6264,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -6463,8 +6553,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 6,
@@ -6745,7 +6835,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4296473308",
       "counts_by_year": [],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2022-09-21T00:00:00"
     },
     {
@@ -6807,8 +6897,7 @@
         {
           "id": "https://openalex.org/W7236610841",
           "display_name": "Proceedings of The 7th International Conference on Advances in Civil and Ecological Engineering Research: Proceedings of ACEER 2025",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -7014,6 +7103,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -7317,9 +7408,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.4390000104904175,
           "display_name": "Life on land",
-          "id": "https://metadata.un.org/sdg/15"
+          "id": "https://metadata.un.org/sdg/15",
+          "score": 0.4390000104904175
         }
       ],
       "study_designs": [],
@@ -7332,8 +7423,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 11,
@@ -7365,7 +7456,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7236709628",
       "counts_by_year": [],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2026-11-20T00:00:00"
     },
     {
@@ -7416,7 +7507,6 @@
         {
           "id": "https://openalex.org/W4415003270",
           "display_name": "2025 5th International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA)",
-          "relationship": "subwork",
           "link_type": "subwork"
         }
       ],
@@ -7785,13 +7875,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5684,
+      "fwci": 2.4312,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.83787814,
+        "value": 0.82939633,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -7807,6 +7897,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -8191,9 +8283,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "display_name": "Life on land",
+          "id": "https://metadata.un.org/sdg/15",
           "score": 0.4390000104904175,
-          "id": "https://metadata.un.org/sdg/15"
+          "display_name": "Life on land"
         }
       ],
       "study_designs": [],
@@ -8206,8 +8298,8 @@
         }
       ],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -8937,8 +9029,7 @@
         {
           "id": "https://openalex.org/W4407590815",
           "display_name": "Proceedings of the 10th International Seminar on Aerospace Science and Technology; ISAST 2024; 17 September, Bali, Indonesia: Integrating Aviation, Aerospace Science and Technology for Climate Solution",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -9511,6 +9602,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -9842,8 +9935,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 22,
@@ -9886,7 +9979,7 @@
       "abstract_inverted_index": null,
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4407567189",
       "counts_by_year": [],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-02-14T00:00:00"
     },
     {
@@ -10498,19 +10591,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1928,
+      "fwci": 1.1303,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63727291,
+        "value": 0.62171813,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 54,
-        "max": 65
+        "max": 64
       },
       "biblio": {
         "volume": null,
@@ -10520,6 +10613,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -10731,8 +10826,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -11223,8 +11318,7 @@
         {
           "id": "https://openalex.org/W7238954349",
           "display_name": "NSG 2024 30th European Meeting of Environmental and Engineering Geophysics",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -11710,19 +11804,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.1928,
+      "fwci": 1.1303,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63727291,
+        "value": 0.62171813,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 54,
-        "max": 65
+        "max": 64
       },
       "biblio": {
         "volume": null,
@@ -11732,6 +11826,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -11974,8 +12070,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -12299,7 +12395,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-09-12T00:00:00"
     },
     {
@@ -12350,8 +12446,7 @@
         {
           "id": "https://openalex.org/W7238954349",
           "display_name": "NSG 2024 30th European Meeting of Environmental and Engineering Geophysics",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -12854,6 +12949,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -13019,8 +13116,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 16,
@@ -13044,9 +13141,8 @@
       ],
       "related_works": [
         "https://openalex.org/W4403342287",
-        "https://openalex.org/W7083169365",
-        "https://openalex.org/W4402462933",
         "https://openalex.org/W4410006642",
+        "https://openalex.org/W4402462933",
         "https://openalex.org/W2749541399",
         "https://openalex.org/W7154487033",
         "https://openalex.org/W4297829315",
@@ -13496,7 +13592,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4402462761",
       "counts_by_year": [],
-      "updated_date": "2026-11-24T14:10:38.155754",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2024-09-12T00:00:00"
     },
     {
@@ -14127,6 +14223,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -14359,8 +14457,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -15440,6 +15538,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -16980,7 +17080,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "ID"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Nadhirah Seraphine",
@@ -17118,6 +17220,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -17931,7 +18035,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392584968",
       "counts_by_year": [],
-      "updated_date": "2026-11-20T13:11:24.684918",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-03-09T00:00:00"
     },
     {
@@ -18208,6 +18312,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -18590,8 +18696,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 15,
@@ -19286,7 +19392,7 @@
           "countries": [
             "ID"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "D N Ardian",
           "raw_affiliation_strings": [
@@ -19487,6 +19593,16 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I4405258543",
+              "display_name": "Kementerian Energi dan Sumber Daya Mineral",
+              "ror": "https://ror.org/00w1baj53",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4405258543"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4405259995",
               "display_name": "Pusat Vulkanologi dan Mitigasi Bencana Geologi",
               "ror": "https://ror.org/031w4pe69",
@@ -19522,6 +19638,7 @@
             {
               "raw_affiliation_string": "Center of Volcanology and Geological Hazard Mitigartion, Geological Agency, Ministry of Energy and Mineral Resources, Bandung, Indonesia",
               "institution_ids": [
+                "https://openalex.org/I4405258543",
                 "https://openalex.org/I4405259995",
                 "https://openalex.org/I4405275694"
               ]
@@ -19573,24 +19690,28 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 4,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "institutions_distinct_count": 5,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5060681375"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I165230279"
+      ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 10.8385,
+      "fwci": 6.6252,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 4,
+      "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.97575431,
+        "value": 0.94428152,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 68,
-        "max": 71
+        "min": 64,
+        "max": 68
       },
       "biblio": {
         "volume": "1071",
@@ -19600,6 +19721,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -19934,8 +20057,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4293577051.pdf",
@@ -19958,7 +20081,7 @@
         "https://openalex.org/W4390923492",
         "https://openalex.org/W4399485410",
         "https://openalex.org/W358218080",
-        "https://openalex.org/W7212386064",
+        "https://openalex.org/W4200548693",
         "https://openalex.org/W2103159529",
         "https://openalex.org/W3209485362",
         "https://openalex.org/W2124609460"
@@ -20323,10 +20446,10 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 3
+          "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-14T07:07:11.269271",
       "created_date": "2022-08-30T00:00:00"
     },
     {
@@ -20539,17 +20662,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I1286329397",
-              "display_name": "United States Geological Survey",
-              "ror": "https://ror.org/035a68863",
-              "country_code": "US",
-              "type": "government",
-              "lineage": [
-                "https://openalex.org/I1286329397",
-                "https://openalex.org/I1335927249"
-              ]
-            },
-            {
               "id": "https://openalex.org/I4392021177",
               "display_name": "Geologic Hazards Science Center",
               "ror": "https://ror.org/038x5dh11",
@@ -20576,7 +20688,6 @@
             {
               "raw_affiliation_string": "Geologic Hazards Science Center, U.S. Geological Survey, Golden, Colorado, USA",
               "institution_ids": [
-                "https://openalex.org/I1286329397",
                 "https://openalex.org/I4392021177"
               ]
             }
@@ -21025,7 +21136,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 7,
-      "institutions_distinct_count": 15,
+      "institutions_distinct_count": 14,
       "corresponding_author_ids": [
         "https://openalex.org/A5008331980",
         "https://openalex.org/A5022261661",
@@ -21037,7 +21148,6 @@
       ],
       "corresponding_institution_ids": [
         "https://openalex.org/I123387679",
-        "https://openalex.org/I1286329397",
         "https://openalex.org/I1294671590",
         "https://openalex.org/I130238516",
         "https://openalex.org/I148261361",
@@ -21066,6 +21176,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -22153,7 +22265,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4220942171",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2022-04-03T00:00:00"
     },
     {
@@ -22396,13 +22508,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6063,
+      "fwci": 3.5679,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91901796,
+        "value": 0.91629794,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -22418,6 +22530,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -22763,9 +22877,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 09002 (2023)",
           "raw_type": "article"
         }
@@ -23298,7 +23412,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -23711,6 +23825,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -23945,9 +24061,9 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
+          "id": "https://metadata.un.org/sdg/3",
           "score": 1.0,
-          "display_name": "Good health and well-being",
-          "id": "https://metadata.un.org/sdg/3"
+          "display_name": "Good health and well-being"
         }
       ],
       "study_designs": [],
@@ -24635,8 +24751,7 @@
         {
           "id": "https://openalex.org/W7238649570",
           "display_name": "THE 11TH INTERNATIONAL CONFERENCE ON THEORETICAL AND APPLIED PHYSICS: The Spirit of Research and Collaboration Facing the COVID-19 Pandemic",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -24792,19 +24907,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0599,
+      "fwci": 1.0156,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65847348,
+        "value": 0.64423806,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 53,
-        "max": 63
+        "min": 52,
+        "max": 62
       },
       "biblio": {
         "volume": "2858",
@@ -24814,6 +24929,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -25044,8 +25161,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -25464,7 +25581,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2023-08-17T00:00:00"
     },
     {
@@ -25588,8 +25705,10 @@
             "id": "https://openalex.org/A5033664469",
             "display_name": "P Utami",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0001-5147-6146",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5147-6146"
+            ]
           },
           "acted_on_behalf_of": [],
           "institutions": [
@@ -25690,19 +25809,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8793,
+      "fwci": 0.8694,
       "is_authors_truncated": false,
       "has_fulltext": true,
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.63959459,
+        "value": 0.63506916,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 68,
-        "max": 71
+        "min": 71,
+        "max": 74
       },
       "biblio": {
         "volume": "1071",
@@ -25712,6 +25831,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -26057,8 +26178,8 @@
         }
       ],
       "has_content": {
-        "pdf": true,
-        "grobid_xml": true
+        "grobid_xml": true,
+        "pdf": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4293577095.pdf",
@@ -26557,7 +26678,7 @@
       "counts_by_year": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -26568,7 +26689,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-01T09:48:08.866793",
+      "updated_date": "2026-12-12T07:42:16.572039",
       "created_date": "2022-08-30T00:00:00"
     },
     {
@@ -26904,8 +27025,21 @@
             ]
           },
           "acted_on_behalf_of": [],
-          "institutions": [],
-          "countries": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I186765156",
+              "display_name": "Universitas Papua",
+              "ror": "https://ror.org/034yyfc81",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I186765156"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Ceni Febi Kurnia Sari",
@@ -26916,14 +27050,16 @@
           "affiliations": [
             {
               "raw_affiliation_string": "Department of Mining Engineering, Universitas Papua, Manokwari, Indonesia",
-              "institution_ids": []
+              "institution_ids": [
+                "https://openalex.org/I186765156"
+              ]
             }
           ]
         }
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 3,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5019695138"
       ],
@@ -26933,13 +27069,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 14.0883,
+      "fwci": 13.2405,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.98768054,
+        "value": 0.9856833,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -26955,6 +27091,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -27236,8 +27374,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -27692,7 +27830,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2025-04-24T00:00:00"
     },
     {
@@ -27747,8 +27885,7 @@
         {
           "id": "https://openalex.org/W7239149500",
           "display_name": "Eighth Geoinformation Science Symposium 2023: Geoinformation Science for Sustainable Planet",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -27988,19 +28125,19 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.941,
+      "fwci": 0.9098,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.66437177,
+        "value": 0.65836211,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 54,
-        "max": 65
+        "max": 64
       },
       "biblio": {
         "volume": null,
@@ -28010,6 +28147,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -28312,13 +28451,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.7646999955177307,
           "display_name": "Sustainable cities and communities",
+          "score": 0.7646999955177307,
           "id": "https://metadata.un.org/sdg/11"
         },
         {
-          "score": 0.6618000268936157,
           "display_name": "Clean water and sanitation",
+          "score": 0.6618000268936157,
           "id": "https://metadata.un.org/sdg/6"
         }
       ],
@@ -28326,8 +28465,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -28342,7 +28481,7 @@
         "https://openalex.org/W4299354795",
         "https://openalex.org/W2556596814",
         "https://openalex.org/W7048643866",
-        "https://openalex.org/W1907324268"
+        "https://openalex.org/W332285802"
       ],
       "abstract_inverted_index": {
         "The": [
@@ -28812,7 +28951,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-30T10:53:49.223530",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2024-01-30T00:00:00"
     },
     {
@@ -29052,6 +29191,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -29393,8 +29534,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 10,
@@ -30075,6 +30216,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -30433,8 +30576,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 23,
@@ -31058,6 +31201,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -31870,21 +32015,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I194343955",
-              "display_name": "Pertamina (Indonesia)",
-              "ror": "https://ror.org/002hgm057",
-              "country_code": "ID",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I194343955"
-              ]
-            }
-          ],
-          "countries": [
-            "ID"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "B.N. Suwardi",
@@ -31895,9 +32027,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "PT Pertamina Hulu Energi",
-              "institution_ids": [
-                "https://openalex.org/I194343955"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -31937,21 +32067,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I194343955",
-              "display_name": "Pertamina (Indonesia)",
-              "ror": "https://ror.org/002hgm057",
-              "country_code": "ID",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I194343955"
-              ]
-            }
-          ],
-          "countries": [
-            "ID"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "A.D.K. Setoputri",
@@ -31962,9 +32079,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "PT Pertamina Hulu Energi",
-              "institution_ids": [
-                "https://openalex.org/I194343955"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -32060,21 +32175,8 @@
             "observed_orcids": []
           },
           "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I194343955",
-              "display_name": "Pertamina (Indonesia)",
-              "ror": "https://ror.org/002hgm057",
-              "country_code": "ID",
-              "type": "company",
-              "lineage": [
-                "https://openalex.org/I194343955"
-              ]
-            }
-          ],
-          "countries": [
-            "ID"
-          ],
+          "institutions": [],
+          "countries": [],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "T. Suroso",
@@ -32085,9 +32187,7 @@
           "affiliations": [
             {
               "raw_affiliation_string": "PT Pertamina Hulu Energi",
-              "institution_ids": [
-                "https://openalex.org/I194343955"
-              ]
+              "institution_ids": []
             }
           ]
         },
@@ -32161,6 +32261,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -32450,8 +32552,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "pdf": false,
-        "grobid_xml": false
+        "grobid_xml": false,
+        "pdf": false
       },
       "content_urls": null,
       "referenced_works_count": 4,
@@ -32938,7 +33040,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204863150",
       "counts_by_year": [],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2026-09-02T00:00:00"
     },
     {
@@ -33331,6 +33433,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -34581,6 +34685,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -34946,8 +35052,8 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.47999998927116394,
           "display_name": "Sustainable cities and communities",
+          "score": 0.47999998927116394,
           "id": "https://metadata.un.org/sdg/11"
         }
       ],
@@ -35357,7 +35463,6 @@
         {
           "id": "https://openalex.org/W4414802689",
           "display_name": "Geographic Approaches to Climate Change and Mitigation: Urban and Rural Perspectives (Volume 1)",
-          "relationship": "subwork",
           "link_type": "subwork"
         }
       ],
@@ -35599,6 +35704,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -36373,19 +36480,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.5221,
+      "fwci": 3.3101,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.82774002,
+        "value": 0.81887202,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 69,
-        "max": 79
+        "max": 78
       },
       "biblio": {
         "volume": "1547",
@@ -36395,6 +36502,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -37579,6 +37688,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -38630,6 +38741,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -39706,6 +39819,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -40025,7 +40140,7 @@
         "https://openalex.org/W7170041101",
         "https://openalex.org/W2980213693",
         "https://openalex.org/W3154708416",
-        "https://openalex.org/W7132663869",
+        "https://openalex.org/W3043350553",
         "https://openalex.org/W7070366368",
         "https://openalex.org/W2528896200",
         "https://openalex.org/W2995029218",
@@ -40386,7 +40501,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4407876597",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2025-02-25T00:00:00"
     },
     {
@@ -40441,8 +40556,7 @@
         {
           "id": "https://openalex.org/W4404953021",
           "display_name": "2024 IEEE International Conference on Aerospace Electronics and Remote Sensing Technology (ICARES)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -40485,6 +40599,16 @@
               "lineage": [
                 "https://openalex.org/I165230279"
               ]
+            },
+            {
+              "id": "https://openalex.org/I4387154144",
+              "display_name": "National Research and Innovation Agency",
+              "ror": "https://ror.org/02hmjzt55",
+              "country_code": "ID",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I4387154144"
+              ]
             }
           ],
           "countries": [
@@ -40494,7 +40618,8 @@
           "contributor_roles": [],
           "raw_author_name": "Maulana Ali Arifin",
           "raw_affiliation_strings": [
-            "Gadjah Mada University,Department Computer Science and Electronics"
+            "Gadjah Mada University,Department Computer Science and Electronics",
+            "Research Center for Satellite Technology, National Research and Innovation Agency, Bogor, Indonesia"
           ],
           "raw_orcid": null,
           "affiliations": [
@@ -40502,6 +40627,12 @@
               "raw_affiliation_string": "Gadjah Mada University,Department Computer Science and Electronics",
               "institution_ids": [
                 "https://openalex.org/I165230279"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Research Center for Satellite Technology, National Research and Innovation Agency, Bogor, Indonesia",
+              "institution_ids": [
+                "https://openalex.org/I4387154144"
               ]
             }
           ]
@@ -40558,7 +40689,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "JP"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Fahd Moumni",
@@ -40795,7 +40928,9 @@
           },
           "acted_on_behalf_of": [],
           "institutions": [],
-          "countries": [],
+          "countries": [
+            "JP"
+          ],
           "is_corresponding": false,
           "contributor_roles": [],
           "raw_author_name": "Yoji Hirakata",
@@ -40818,13 +40953,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5904,
+      "fwci": 2.5617,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89190507,
+        "value": 0.8901246,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -40840,6 +40975,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -41086,8 +41223,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1.0,
           "display_name": "Industry, innovation and infrastructure",
+          "score": 1.0,
           "id": "https://metadata.un.org/sdg/9"
         }
       ],
@@ -41653,7 +41790,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2024-12-04T00:00:00"
     },
     {
@@ -41708,7 +41845,6 @@
         {
           "id": "https://openalex.org/W4409474942",
           "display_name": "2024 Ninth International Conference on Informatics and Computing (ICIC)",
-          "relationship": "subwork",
           "link_type": "subwork"
         }
       ],
@@ -41744,6 +41880,16 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
+              "id": "https://openalex.org/I165230279",
+              "display_name": "Universitas Gadjah Mada",
+              "ror": "https://ror.org/03ke6d638",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165230279"
+              ]
+            },
+            {
               "id": "https://openalex.org/I4210122635",
               "display_name": "Universitas 17 Agustus 1945 Surabaya",
               "ror": "https://ror.org/02xrm8562",
@@ -41761,10 +41907,17 @@
           "contributor_roles": [],
           "raw_author_name": "Fridy Mandita",
           "raw_affiliation_strings": [
+            "Department of Computer Science and Electronics, Gadjah Mada University, Yogyakarta, Indonesia",
             "Informatic Engineering University 17 Agustus 1945 Surabaya,Yogyakarta,Indonesia"
           ],
           "raw_orcid": null,
           "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Science and Electronics, Gadjah Mada University, Yogyakarta, Indonesia",
+              "institution_ids": [
+                "https://openalex.org/I165230279"
+              ]
+            },
             {
               "raw_affiliation_string": "Informatic Engineering University 17 Agustus 1945 Surabaya,Yogyakarta,Indonesia",
               "institution_ids": [
@@ -41930,6 +42083,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -42529,7 +42684,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409474735",
       "counts_by_year": [],
-      "updated_date": "2026-12-07T08:38:52.554165",
+      "updated_date": "2026-12-10T08:27:13.731797",
       "created_date": "2025-04-16T00:00:00"
     },
     {
@@ -42590,8 +42745,7 @@
         {
           "id": "https://openalex.org/W4399345425",
           "display_name": "Proceedings of the International Conference on Radioscience, Equatorial Atmospheric Science and Environment and Humanosphere Science: INCREASE 2023, 21–22 Nov, Indonesia",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -42854,18 +43008,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.5642,
+      "fwci": 2.5116,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.91663606,
+        "value": 0.91720897,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 71,
+        "min": 70,
         "max": 75
       },
       "biblio": {
@@ -42876,6 +43030,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -43126,13 +43282,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.821399986743927,
           "display_name": "Climate action",
+          "score": 0.821399986743927,
           "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "score": 0.7250000238418579,
           "display_name": "Sustainable cities and communities",
+          "score": 0.7250000238418579,
           "id": "https://metadata.un.org/sdg/11"
         }
       ],
@@ -43211,7 +43367,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-06-05T00:00:00"
     },
     {
@@ -43272,8 +43428,7 @@
         {
           "id": "https://openalex.org/W4399345425",
           "display_name": "Proceedings of the International Conference on Radioscience, Equatorial Atmospheric Science and Environment and Humanosphere Science: INCREASE 2023, 21–22 Nov, Indonesia",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -43599,16 +43754,6 @@
               "lineage": [
                 "https://openalex.org/I169016828"
               ]
-            },
-            {
-              "id": "https://openalex.org/I3129591023",
-              "display_name": "University of Shimane",
-              "ror": "https://ror.org/04m42eq84",
-              "country_code": "JP",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I3129591023"
-              ]
             }
           ],
           "countries": [
@@ -43625,8 +43770,7 @@
             {
               "raw_affiliation_string": "Department of Electronic and Control Systems Engineering, Shimane University, Shimane, 690-0823, Japan",
               "institution_ids": [
-                "https://openalex.org/I169016828",
-                "https://openalex.org/I3129591023"
+                "https://openalex.org/I169016828"
               ]
             }
           ]
@@ -43634,7 +43778,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 6,
+      "institutions_distinct_count": 5,
       "corresponding_author_ids": [
         "https://openalex.org/A5040351015"
       ],
@@ -43643,19 +43787,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 0.8547,
+      "fwci": 0.8372,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.71391847,
+        "value": 0.71258134,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
         "min": 54,
-        "max": 65
+        "max": 64
       },
       "biblio": {
         "volume": null,
@@ -43665,6 +43809,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -43937,8 +44083,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.46149998903274536,
           "display_name": "Climate action",
+          "score": 0.46149998903274536,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -44007,7 +44153,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2024-06-05T00:00:00"
     },
     {
@@ -44070,8 +44216,7 @@
         {
           "id": "https://openalex.org/W7238587671",
           "display_name": "3RD CONFERENCE ON INNOVATION IN TECHNOLOGY AND ENGINEERING SCIENCE 2022 (CITES2022): Innovation in Technology and Science for New Era of Engineering Professionalism",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -44379,19 +44524,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.882,
+      "fwci": 1.8196,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.79665601,
+        "value": 0.78934386,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 65,
-        "max": 71
+        "min": 64,
+        "max": 70
       },
       "biblio": {
         "volume": "2891",
@@ -44401,6 +44546,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -44730,8 +44877,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -45189,7 +45336,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2024-05-29T00:00:00"
     },
     {
@@ -45470,13 +45617,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.2996,
+      "fwci": 5.0779,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94973203,
+        "value": 0.9474981,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -45492,6 +45639,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -45788,9 +45937,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 04004 (2023)",
           "raw_type": "article"
         }
@@ -46359,7 +46508,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -46715,13 +46864,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.3062,
+      "fwci": 2.2095,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 3,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.85601152,
+        "value": 0.84885157,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -46737,6 +46886,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -46971,9 +47122,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 01005 (2023)",
           "raw_type": "article"
         }
@@ -47533,7 +47684,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -47847,18 +47998,18 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.1199,
+      "fwci": 2.0312,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.81038625,
+        "value": 0.80307051,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 63,
+        "min": 62,
         "max": 68
       },
       "biblio": {
@@ -47869,6 +48020,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -48198,9 +48351,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 09003 (2023)",
           "raw_type": "article"
         }
@@ -48251,8 +48404,8 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.5378999710083008,
           "display_name": "Industry, innovation and infrastructure",
+          "score": 0.5378999710083008,
           "id": "https://metadata.un.org/sdg/9"
         }
       ],
@@ -48790,7 +48943,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-26T09:34:50.682384",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -49009,18 +49162,18 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.0916,
+      "fwci": 4.8266,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92641879,
+        "value": 0.92407633,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
       "cited_by_percentile_year": {
-        "min": 63,
+        "min": 62,
         "max": 68
       },
       "biblio": {
@@ -49031,6 +49184,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -49353,9 +49508,9 @@
           },
           "license": null,
           "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
           "raw_source_name": "E3S Web of Conferences, Vol 468, p 02003 (2023)",
           "raw_type": "article"
         }
@@ -49850,7 +50005,7 @@
           "cited_by_count": 2
         }
       ],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-11T08:11:17.765722",
       "created_date": "2023-12-22T00:00:00"
     },
     {
@@ -49905,8 +50060,7 @@
         {
           "id": "https://openalex.org/W4389317924",
           "display_name": "2023 IEEE International Conference on Aerospace Electronics and Remote Sensing Technology (ICARES)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -50181,13 +50335,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 2.6074,
+      "fwci": 2.5887,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.89947575,
+        "value": 0.89837539,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -50203,6 +50357,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -50463,8 +50619,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 1.0,
           "display_name": "Industry, innovation and infrastructure",
+          "score": 1.0,
           "id": "https://metadata.un.org/sdg/9"
         }
       ],
@@ -50988,7 +51144,7 @@
           "cited_by_count": 4
         }
       ],
-      "updated_date": "2026-11-28T09:27:14.034486",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2023-12-05T00:00:00"
     },
     {
@@ -51250,13 +51406,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2397,
+      "fwci": 4.0624,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92127148,
+        "value": 0.91774071,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -51272,6 +51428,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -51917,8 +52075,7 @@
         {
           "id": "https://openalex.org/W7238643191",
           "display_name": "INTERNATIONAL CONFERENCE ON APPLIED COMPUTATIONAL INTELLIGENCE AND ANALYTICS (ACIA-2022)",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -52160,19 +52317,19 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 1.0599,
+      "fwci": 1.0156,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 1,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.65847348,
+        "value": 0.64423806,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
       "cited_by_percentile_year": {
-        "min": 53,
-        "max": 63
+        "min": 52,
+        "max": 62
       },
       "biblio": {
         "volume": "2705",
@@ -52182,6 +52339,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -52711,7 +52870,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-23T12:01:36.302904",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2023-06-17T00:00:00"
     },
     {
@@ -52856,7 +53015,7 @@
           "countries": [
             "ID"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Wiwit Suryanto",
           "raw_affiliation_strings": [
@@ -52876,7 +53035,9 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5040351015"
+      ],
       "corresponding_institution_ids": [
         "https://openalex.org/I165230279"
       ],
@@ -52901,6 +53062,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -53243,8 +53406,8 @@
       "referenced_works_count": 3,
       "referenced_works": [
         "https://openalex.org/W2786591839",
-        "https://openalex.org/W4252593548",
-        "https://openalex.org/W7007691775"
+        "https://openalex.org/W4240650748",
+        "https://openalex.org/W4252593548"
       ],
       "related_works": [
         "https://openalex.org/W3043398225",
@@ -53428,7 +53591,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4293577124",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-14T07:07:11.269271",
       "created_date": "2022-08-30T00:00:00"
     },
     {
@@ -53573,7 +53736,7 @@
           "countries": [
             "ID"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Wiwit Suryanto",
           "raw_affiliation_strings": [
@@ -53593,7 +53756,9 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5040351015"
+      ],
       "corresponding_institution_ids": [
         "https://openalex.org/I165230279"
       ],
@@ -53618,6 +53783,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -54276,7 +54443,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4293577139",
       "counts_by_year": [],
-      "updated_date": "2026-12-03T09:09:56.398399",
+      "updated_date": "2026-12-14T07:07:11.269271",
       "created_date": "2022-08-30T00:00:00"
     },
     {
@@ -54602,16 +54769,6 @@
           "acted_on_behalf_of": [],
           "institutions": [
             {
-              "id": "https://openalex.org/I22299242",
-              "display_name": "Kyoto University",
-              "ror": "https://ror.org/02kpeqv85",
-              "country_code": "JP",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I22299242"
-              ]
-            },
-            {
               "id": "https://openalex.org/I4400573210",
               "display_name": "Research Institute for Sustainable Humanosphere",
               "ror": "https://ror.org/05dfqh778",
@@ -54637,7 +54794,6 @@
             {
               "raw_affiliation_string": "Research Institute for Sustainable Humanosphere (RISH), Kyoto University, Gokasho, Uji, Kyoto 611-0011, JAPAN",
               "institution_ids": [
-                "https://openalex.org/I22299242",
                 "https://openalex.org/I4400573210"
               ]
             }
@@ -54732,7 +54888,7 @@
       ],
       "institutions": [],
       "countries_distinct_count": 2,
-      "institutions_distinct_count": 5,
+      "institutions_distinct_count": 4,
       "corresponding_author_ids": [
         "https://openalex.org/A5032312803"
       ],
@@ -54741,13 +54897,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 19.0178,
+      "fwci": 18.3964,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 25,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.99676608,
+        "value": 0.99634636,
         "is_in_top_1_percent": true,
         "is_in_top_10_percent": true
       },
@@ -54763,6 +54919,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -55037,8 +55195,8 @@
       },
       "sustainable_development_goals": [
         {
-          "score": 0.75,
           "display_name": "Climate action",
+          "score": 0.75,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -55482,7 +55640,7 @@
           "cited_by_count": 3
         }
       ],
-      "updated_date": "2026-11-21T10:27:49.728292",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2022-07-22T00:00:00"
     },
     {
@@ -55584,7 +55742,7 @@
           "countries": [
             "ID"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Budi Legowo",
           "raw_affiliation_strings": [
@@ -55774,19 +55932,21 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5053830380"
+      ],
       "corresponding_institution_ids": [
         "https://openalex.org/I119896790"
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 6.2852,
+      "fwci": 6.0197,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 7,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.96157365,
+        "value": 0.96037736,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -55802,6 +55962,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -56548,7 +56710,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-14T07:07:11.269271",
       "created_date": "2022-02-24T00:00:00"
     },
     {
@@ -56910,6 +57072,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -57722,8 +57886,7 @@
         {
           "id": "https://openalex.org/W4416626255",
           "display_name": "Proceedings of the 2025 9th International Conference on Intelligent Systems, Metaheuristics & Swarm Intelligence",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -57781,7 +57944,7 @@
           "countries": [
             "ID"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "Theo Alvin Ryanto",
           "raw_affiliation_strings": [
@@ -58066,8 +58229,13 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5043797802"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134635517",
+        "https://openalex.org/I4387154144"
+      ],
       "apc_list": null,
       "apc_paid": null,
       "fwci": 0.0,
@@ -58089,6 +58257,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -58367,8 +58537,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4416626230.pdf",
@@ -58662,7 +58832,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416626230",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-13T07:27:06.082647",
       "created_date": "2025-11-25T00:00:00"
     },
     {
@@ -58771,7 +58941,7 @@
           "countries": [
             "ID"
           ],
-          "is_corresponding": false,
+          "is_corresponding": true,
           "contributor_roles": [],
           "raw_author_name": "A D Prasetio",
           "raw_affiliation_strings": [
@@ -59178,8 +59348,12 @@
       "institutions": [],
       "countries_distinct_count": 1,
       "institutions_distinct_count": 2,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [],
+      "corresponding_author_ids": [
+        "https://openalex.org/A5084942336"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4387154144"
+      ],
       "apc_list": null,
       "apc_paid": null,
       "fwci": 0.0,
@@ -59201,6 +59375,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -59477,8 +59653,8 @@
         }
       ],
       "has_content": {
-        "grobid_xml": true,
-        "pdf": true
+        "pdf": true,
+        "grobid_xml": true
       },
       "content_urls": {
         "pdf": "https://content.openalex.org/works/W4403658132.pdf",
@@ -60056,7 +60232,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403658132",
       "counts_by_year": [],
-      "updated_date": "2026-11-25T09:40:18.809321",
+      "updated_date": "2026-12-14T07:07:11.269271",
       "created_date": "2024-10-23T00:00:00"
     },
     {
@@ -60712,6 +60888,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -60923,17 +61101,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.651199996471405
+          "score": 0.651199996471405,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -61854,6 +62032,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -62065,17 +62245,17 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.651199996471405
+          "score": 0.651199996471405,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 5,
@@ -62391,8 +62571,7 @@
         {
           "id": "https://openalex.org/W4411521649",
           "display_name": "MassMin 2024: Proceedings of the International Conference & Exhibition on Mass Mining",
-          "relationship": "volume",
-          "link_type": "volume"
+          "link_type": "subwork"
         }
       ],
       "lineage": [
@@ -62556,6 +62735,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -62789,22 +62970,22 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "id": "https://metadata.un.org/sdg/6",
           "display_name": "Clean water and sanitation",
-          "score": 0.6618000268936157
+          "score": 0.6618000268936157,
+          "id": "https://metadata.un.org/sdg/6"
         },
         {
-          "id": "https://metadata.un.org/sdg/9",
           "display_name": "Industry, innovation and infrastructure",
-          "score": 0.5378999710083008
+          "score": 0.5378999710083008,
+          "id": "https://metadata.un.org/sdg/9"
         }
       ],
       "study_designs": [],
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 0,
@@ -63389,7 +63570,7 @@
       },
       "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411521539",
       "counts_by_year": [],
-      "updated_date": "2026-11-22T12:46:00.618207",
+      "updated_date": "2026-12-07T08:38:52.554165",
       "created_date": "2025-10-10T00:00:00"
     },
     {
@@ -63986,13 +64167,13 @@
       ],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 4.2397,
+      "fwci": 4.0624,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 4,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.92127148,
+        "value": 0.91774071,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -64008,6 +64189,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -64273,8 +64456,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 9,
@@ -65320,16 +65503,6 @@
               "lineage": [
                 "https://openalex.org/I134635517"
               ]
-            },
-            {
-              "id": "https://openalex.org/I4404532933",
-              "display_name": "Universitas Teknologi Bandung",
-              "ror": "https://ror.org/00rj2jz45",
-              "country_code": "ID",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I4404532933"
-              ]
             }
           ],
           "countries": [
@@ -65346,8 +65519,7 @@
             {
               "raw_affiliation_string": "Graduate Program of Geophysical Engineering, Faculty of Mining and Petroleum Engineering, Institut Teknologi Bandung, Bandung 40132, Indonesia",
               "institution_ids": [
-                "https://openalex.org/I134635517",
-                "https://openalex.org/I4404532933"
+                "https://openalex.org/I134635517"
               ]
             }
           ]
@@ -65439,18 +65611,18 @@
       ],
       "institutions": [],
       "countries_distinct_count": 1,
-      "institutions_distinct_count": 8,
+      "institutions_distinct_count": 7,
       "corresponding_author_ids": [],
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 5.2996,
+      "fwci": 5.0779,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 5,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.94973203,
+        "value": 0.9474981,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": true
       },
@@ -65466,6 +65638,8 @@
       },
       "is_retracted": false,
       "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
       "is_paratext": false,
       "is_xpac": false,
       "primary_topic": {
@@ -65747,8 +65921,8 @@
       "awards": [],
       "funders": [],
       "has_content": {
-        "grobid_xml": false,
-        "pdf": false
+        "pdf": false,
+        "grobid_xml": false
       },
       "content_urls": null,
       "referenced_works_count": 17,
@@ -66234,7 +66408,7 @@
           "cited_by_count": 5
         }
       ],
-      "updated_date": "2026-11-29T10:15:13.290424",
+      "updated_date": "2026-12-08T11:01:30.141942",
       "created_date": "2023-09-23T00:00:00"
     }
   ],
@@ -71568,13 +71742,13 @@
         "date-parts": [
           [
             2026,
-            10,
-            5
+            12,
+            11
           ]
         ],
-        "date-time": "2026-10-05T19:53:12Z",
-        "timestamp": 1791229992820,
-        "version": "4.1.0"
+        "date-time": "2026-12-11T07:34:17Z",
+        "timestamp": 1796974457881,
+        "version": "4.11.3"
       },
       "reference-count": 36,
       "publisher": "EDP Sciences",
@@ -71626,7 +71800,7 @@
       },
       "page": "04004",
       "source": "Crossref",
-      "is-referenced-by-count": 3,
+      "is-referenced-by-count": 4,
       "title": [
         "Structural map of Sulawesi derives from gravity data and its implications for geothermal systems"
       ],
