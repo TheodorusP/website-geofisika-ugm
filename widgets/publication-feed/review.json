@@ -667,6 +667,21 @@
     ]
   },
   {
+    "id": "https://openalex.org/W3134106901",
+    "title": "Morphological changes of Anak Krakatau after the 22 December 2018 flank collapsed",
+    "reason": "unverified_or_ineligible_ranking",
+    "staff": [
+      "Herlan Darmawan",
+      "Wahyudi"
+    ],
+    "publication_date": "2025-09-26",
+    "doi": "https://doi.org/10.1186/s40562-025-00414-5",
+    "journal": "Geoscience Letters",
+    "issns": [
+      "2196-4092"
+    ]
+  },
+  {
     "id": "https://openalex.org/W4392582714",
     "title": "Tracking CO2 mobility during magma-limestone interaction: insights from spectroscopic analysis of experiments",
     "reason": "not_journal_article_or_review",
@@ -1921,18 +1936,6 @@
       "1755-1315",
       "1755-1307"
     ]
-  },
-  {
-    "id": "https://openalex.org/W7143901455",
-    "title": "Kernel Density Estimation: Examining the Effect of Kernel Function, Bandwidth, and Grid Cell Size in Mapping Earthquake-Prone in Indonesia",
-    "reason": "not_journal_article_or_review",
-    "staff": [
-      "Wiwit Suryanto"
-    ],
-    "publication_date": "2026-03-31",
-    "doi": "https://doi.org/10.21203/rs.3.rs-5264767/v1",
-    "journal": "Research Square",
-    "issns": []
   },
   {
     "id": "https://openalex.org/W7136671650",
