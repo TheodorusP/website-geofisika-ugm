@@ -198,6 +198,7 @@
     wrap.setAttribute('role', 'region');
     wrap.setAttribute('aria-label', caption + ' — tabel dapat digulir');
     var table = node('table', 'gf-rpkps-table');
+    if (block.presentation_role === 'identity') table.className += ' gf-rpkps-normalized-identity';
     if (block.column_weights && block.column_weights.length) {
       var cols = node('colgroup');
       var total = block.column_weights.reduce(function (a, b) { return a + b; }, 0);
@@ -222,8 +223,11 @@
         }
         entry.rowHeader = !cell.header && ci === 0 && !!cell.text && !prefix.includes('authorization') && !prefix.startsWith('gf-rpkps-document-');
         entry.element = node(cell.header || entry.rowHeader ? 'th' : 'td');
+        if (cell.presentation_role === 'logo') entry.element.className = 'gf-rpkps-normalized-logo';
+        if (cell.presentation_role === 'institution') entry.element.className = 'gf-rpkps-normalized-institution';
         if (!cell.header && ci === 0 && prefix.includes('authorization')) entry.element.className = 'gf-rpkps-date-cell';
         if (cell.display_text !== undefined) { entry.element.textContent = cell.display_text; entry.element.style.whiteSpace = 'pre-line'; }
+        else if (cell.blocks && cell.blocks.some(function (block) { return block.type === 'table'; }) && renderCell) renderCell(entry.element,cell.blocks,prefix+'-cell-'+entries.length);
         else if (cell.header) fieldLabel(entry.element, cell.text);
         else if (cell.positioned_words && cell.source_size) {
           var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');

@@ -82,6 +82,13 @@
 .gf-rpkps-source-lines{white-space:pre-line!important}
 .gf-rpkps-source-svg{display:block;width:100%;height:auto}
 .gf-rpkps-source-svg text{font-family:"Open Sans",Arial,sans-serif!important}
+.gf-rpkps-source-document .gf-rpkps-table :is(th,td,p,li){font-family:"Open Sans",Arial,sans-serif!important;font-size:12px!important;line-height:1.8!important}
+.gf-rpkps-source-document .gf-rpkps-table p{margin:0 0 10px!important;white-space:normal}
+.gf-rpkps-source-document .gf-rpkps-table p:last-child{margin-bottom:0!important}
+.gf-rpkps-source-document .gf-rpkps-normalized-identity>tbody>tr:nth-child(3)>th:nth-child(4){white-space:nowrap;overflow-wrap:normal}
+.gf-rpkps-source-document .gf-rpkps-normalized-logo{text-align:center;vertical-align:middle}
+.gf-rpkps-source-document .gf-rpkps-normalized-logo .gf-rpkps-logo{display:block;width:90px;max-width:100%;max-height:100px;object-fit:contain;margin:0 auto!important}
+.gf-rpkps-source-document .gf-rpkps-normalized-institution{line-height:1.8;vertical-align:middle}
 .gf-rpkps-document-table>tbody>tr>.gf-rpkps-semester-heading{white-space:nowrap;overflow-wrap:normal;padding-left:6px;padding-right:6px}
 .gf-rpkps-document-table>tbody>tr>.gf-rpkps-course-code-cell{background:#fff!important;color:#344654!important;font-weight:400}
 .gf-rpkps-field-id,.gf-rpkps-field-en{display:block}

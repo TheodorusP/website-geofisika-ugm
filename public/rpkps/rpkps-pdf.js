@@ -133,13 +133,18 @@
     ];
   }
   function buildDefinition(table, logo, filename, cover) {
-    var bodyTable = tag(table) === 'table' ? makeTable(table, 595.28 - 56.7) : content(table, 595.28 - 56.7);
-    var documentContent = [bodyTable];
+    var bodyBlocks = [];
+    function appendDocument(element) {
+      if (['table','p','ul','ol','img','svg'].includes(tag(element))) bodyBlocks.push(content(element,595.28-56.7));
+      else Array.from(element.children).forEach(appendDocument);
+    }
+    appendDocument(table);
+    var documentContent = bodyBlocks.slice();
     if (cover) {
       if (!logo) throw new Error('Missing cover logo');
       documentContent = coverPage(cover);
       documentContent[documentContent.length - 1].pageBreak = 'after';
-      documentContent.push(bodyTable);
+      documentContent.push.apply(documentContent,bodyBlocks);
     }
     var definition = {
       pageSize: 'A4', pageOrientation: 'portrait', pageMargins: [28.35, 28.35, 28.35, 28.35],
