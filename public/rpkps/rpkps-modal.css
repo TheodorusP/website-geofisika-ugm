@@ -89,6 +89,21 @@
 .gf-rpkps-source-document .gf-rpkps-normalized-logo{text-align:center;vertical-align:middle}
 .gf-rpkps-source-document .gf-rpkps-normalized-logo .gf-rpkps-logo{display:block;width:90px;max-width:100%;max-height:100px;object-fit:contain;margin:0 auto!important}
 .gf-rpkps-source-document .gf-rpkps-normalized-institution{line-height:1.8;vertical-align:middle}
+/* Shared pilot treatment: identical section frame, header colors and spacing. */
+.gf-rpkps-source-document .gf-rpkps-table :is(th,td,p,li){line-height:1.65!important}
+.gf-rpkps-source-document .gf-rpkps-table :is(th,td){overflow-wrap:break-word}
+.gf-rpkps-source-document>.gf-rpkps-table-wrap+.gf-rpkps-table-wrap{margin-top:-1px}
+.gf-rpkps-source-document .gf-rpkps-table .gf-rpkps-role-section-label{padding:10px 8px;line-height:1.5!important;background:#f5f8fb!important;color:#073c64!important;font-weight:700}
+.gf-rpkps-source-document .gf-rpkps-table .gf-rpkps-role-section-content{padding:0!important;background:#fff!important;font-weight:400}
+.gf-rpkps-source-document .gf-rpkps-role-section-content>p{padding:0 10px;margin:10px 0!important}
+.gf-rpkps-source-document .gf-rpkps-role-section-content>.gf-rpkps-table-wrap{margin:0;border:0;border-radius:0}
+.gf-rpkps-source-document .gf-rpkps-table .gf-rpkps-role-row-code{background:#f5f8fb!important;color:#073c64!important;font-weight:700}
+.gf-rpkps-source-document .gf-rpkps-table .gf-rpkps-role-column-heading{background:#edf3f7!important;color:#073c64!important;font-weight:700}
+.gf-rpkps-source-document .gf-rpkps-normalized-identity>tbody>tr>th{background:#f5f8fb!important;padding:10px;color:#073c64!important}
+.gf-rpkps-source-document .gf-rpkps-normalized-identity>tbody>tr>td{padding:10px}
+.gf-rpkps-source-document .gf-rpkps-role-section-content .gf-rpkps-table p{padding:0;margin:0!important}
+.gf-rpkps-source-document .gf-rpkps-table .gf-rpkps-role-matrix-mark{text-align:left;font-size:12px!important;line-height:1.65!important}
+.gf-rpkps-source-document .gf-rpkps-normalized-logo .gf-rpkps-logo{width:100%;max-height:88px;object-fit:contain;object-position:center;margin:auto!important}
 .gf-rpkps-document-table>tbody>tr>.gf-rpkps-semester-heading{white-space:nowrap;overflow-wrap:normal;padding-left:6px;padding-right:6px}
 .gf-rpkps-document-table>tbody>tr>.gf-rpkps-course-code-cell{background:#fff!important;color:#344654!important;font-weight:400}
 .gf-rpkps-field-id,.gf-rpkps-field-en{display:block}

@@ -52,7 +52,7 @@
       text: Array.from(element.children).map(function (line) { return line.textContent; }).join('\n'),
       margin: [0, 0, 0, 0]
     };
-    if (hasClass(element, 'gf-rpkps-document-logo-cell')) return {
+    if (hasClass(element, 'gf-rpkps-document-logo-cell') || hasClass(element, 'gf-rpkps-normalized-logo')) return {
       image: 'ugmLogo', fit: [availableWidth, 44], alignment: 'center', margin: [0, 1.5, 0, 1.5]
     };
     if (tag(element) === 'img') return {image: 'ugmLogo', fit: [32, 32], alignment: 'center', margin: [0, 1, 0, 1]};

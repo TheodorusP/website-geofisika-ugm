@@ -118,6 +118,7 @@
         }
     }
     if (data.document_blocks) data.document_blocks.forEach(checkBlock);
+    if (data.presentation_blocks) data.presentation_blocks.forEach(checkBlock);
     return data;
   }
   function restore() {
@@ -199,6 +200,7 @@
     wrap.setAttribute('aria-label', caption + ' — tabel dapat digulir');
     var table = node('table', 'gf-rpkps-table');
     if (block.presentation_role === 'identity') table.className += ' gf-rpkps-normalized-identity';
+    if (block.presentation_role && /^[a-z-]+$/.test(block.presentation_role)) table.className += ' gf-rpkps-role-' + block.presentation_role;
     if (block.column_weights && block.column_weights.length) {
       var cols = node('colgroup');
       var total = block.column_weights.reduce(function (a, b) { return a + b; }, 0);
@@ -221,8 +223,9 @@
             grid[ri + dy][ci + dx] = entry;
           }
         }
-        entry.rowHeader = !cell.header && ci === 0 && !!cell.text && !prefix.includes('authorization') && !prefix.startsWith('gf-rpkps-document-');
+        entry.rowHeader = !cell.header && ci === 0 && !!cell.text && !prefix.includes('authorization') && !prefix.includes('gf-rpkps-document-');
         entry.element = node(cell.header || entry.rowHeader ? 'th' : 'td');
+        if (cell.presentation_role && /^[a-z-]+$/.test(cell.presentation_role)) entry.element.className = 'gf-rpkps-role-' + cell.presentation_role;
         if (cell.presentation_role === 'logo') entry.element.className = 'gf-rpkps-normalized-logo';
         if (cell.presentation_role === 'institution') entry.element.className = 'gf-rpkps-normalized-institution';
         if (!cell.header && ci === 0 && prefix.includes('authorization')) entry.element.className = 'gf-rpkps-date-cell';
@@ -251,7 +254,7 @@
           entry.element.appendChild(svg);
         } else if (cell.blocks && cell.blocks.length && renderCell) renderCell(entry.element, cell.blocks, prefix + '-cell-' + entries.length);
         else entry.element.textContent = cell.text;
-        if (cell.preserve_lines && !cell.positioned_words) entry.element.className = 'gf-rpkps-source-lines';
+        if (cell.preserve_lines && !cell.positioned_words && cell.display_text === undefined && !cell.header) entry.element.className += ' gf-rpkps-source-lines';
         if (cell.section_title) {
           entry.element.setAttribute('data-rpkps-section-title', cell.section_title);
           entry.element.id = prefix + '-section-' + entries.length;
@@ -261,7 +264,8 @@
         if (cell.rowspan) entry.element.rowSpan = cell.rowspan;
         if (cell.header || entry.rowHeader) {
           if (!entry.element.id) entry.element.id = prefix + '-h' + entries.length;
-          entry.element.setAttribute('scope', cell.header ? (entry.width === 1 ? 'col' : 'colgroup') : (entry.height === 1 ? 'row' : 'rowgroup'));
+          var rowLabel = ['row-code','section-label'].includes(cell.presentation_role) || entry.rowHeader;
+          entry.element.setAttribute('scope', rowLabel ? (entry.height === 1 ? 'row' : 'rowgroup') : (entry.width === 1 ? 'col' : 'colgroup'));
         }
         entries.push(entry);
         ci += entry.width;
@@ -334,7 +338,7 @@
     coverFragment.appendChild(summary);
     if (data.document_blocks) {
       var sourceDocument = node('div', 'gf-rpkps-source-document');
-      data.document_blocks.forEach(function (block, index) { appendBlock(sourceDocument, block, {id: 'document-' + index, title: 'RPKPS'}, index); });
+      (data.presentation_blocks || data.document_blocks).forEach(function (block, index) { appendBlock(sourceDocument, block, {id: 'document-' + index, title: 'RPKPS'}, index); });
       var mainTables = sourceDocument.querySelectorAll('table');
       Array.from(mainTables).forEach(function (table) { table.className += ' gf-rpkps-original-table'; });
       var targets = sourceDocument.querySelectorAll('[data-rpkps-section-title]');
